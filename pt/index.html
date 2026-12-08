@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Os pais são avisados</h3>
-        <p>Alerta imediato para as mensagens graves, resumo da noite para as outras. Os alertas são discretos: os detalhes são lidos no telefone protegido, com o seu código.</p>
+        <p>Alerta imediato para as mensagens graves, resumo da noite para as outras. Os alertas são discretos: os detalhes são lidos no telefone protegido, com o seu código. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Ainda não disponível em alguns países.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Difícil de contornar</h3>
@@ -90,13 +90,19 @@
         <table class="prix">
           <thead><tr><th scope="col">País</th><th scope="col">Por mês</th><th scope="col">Por ano</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Cabo Verde</th><td><bdi>US$ 1,59</bdi></td><td><bdi>US$ 15,99</bdi></td></tr>
+            <tr><th scope="row">Cabo Verde 📵</th><td><bdi>US$ 1,59</bdi></td><td><bdi>US$ 15,99</bdi></td></tr>
             <tr><th scope="row">Guiné-Bissau</th><td><bdi>€ 0,99</bdi></td><td><bdi>€ 9,99</bdi></td></tr>
             <tr><th scope="row">Moçambique</th><td><bdi>US$ 1,09</bdi></td><td><bdi>US$ 10,99</bdi></td></tr>
             <tr><th scope="row">Portugal</th><td><bdi>€ 3,69</bdi></td><td><bdi>€ 36,99</bdi></td></tr>
           </tbody>
         </table>
         <p>Em alguns países, podem ser acrescentados impostos locais. O Google Play mostra o preço exato antes da compra.</p>
+        <p>📵 <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Países sem alertas pela internet por enquanto</a></p>
+      </details>
+      <details id="sans-alertes">
+        <summary>📵 Países sem alertas pela internet por enquanto</summary>
+        <p>Bahrein, Burkina Faso, Cabo Verde, Catar, Chade, Costa do Marfim, Gabão, Gana, Guiné, Ilhas Cayman, Jamaica, Maurício, Níger, República do Congo, Ruanda, Tanzânia, Uganda, Zâmbia, Zimbábue.</p>
+        <p>Nesses países, o Cocorico oculta as mensagens, mas os pais não são avisados à distância, mesmo que a criança ou o adolescente toque em “Preciso de ajuda”. O tipo, o app e a hora são lidos no telefone protegido, com o código.</p>
       </details>
     </div>
 
@@ -234,6 +240,7 @@
         </ul>
         <p>Os alertas nunca contêm o texto das mensagens, nem quem enviou, nem os contatos, nem a localização, nem as fotos.</p>
         <p>O serviço ntfy recebe esses alertas para transmiti-los. Como qualquer página da web, ele vê o endereço IP do telefone. Com as configurações habituais, guarda cada alerta por cerca de 12 horas e pode usar um serviço do Google (Firebase) para entregá-lo. Quem conhecer o nome do canal pode ler esses alertas: mantenha-o em segredo. O ntfy tem sua própria política de privacidade (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>Em alguns países, o Cocorico ainda não oferece os alertas pela internet. Nesse caso, nenhum alerta é enviado e o serviço ntfy não recebe nada.</p>
         <p>O Cocorico também baixa, uma vez por dia, a lista de palavras atualizada do GitHub (github.com). Nada é enviado: como em qualquer página da web, o GitHub vê apenas o endereço IP do telefone. Cada lista é assinada: o Cocorico recusa uma lista que não venha de nós.</p>
         <p>Assinatura: é paga e gerida unicamente pelo Google Play. O Cocorico apenas pergunta ao Google Play, a partir do telefone, se há uma assinatura em curso. Não recebemos seus dados bancários, nem seu nome, nem seu e-mail: não temos servidor. O Google Play tem sua própria política de privacidade (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>Idade, nos países e estados em que a lei exige: se alguém escolher “É para mim”, o Cocorico pede ao Google Play a faixa etária ligada à conta do telefone, para saber se a pessoa tem menos de 18 anos. Nesse caso, um dos pais deve instalar o Cocorico. A resposta não é gravada, nem enviada, nem usada para outra coisa.</p>
@@ -273,7 +280,7 @@
   // Lien vers la confidentialité : la politique s'ouvre directement.
   function ouvrir() { if (location.hash === '#confidentialite') document.querySelector('#confidentialite + .faq details').open = true; }
   addEventListener('hashchange', ouvrir); ouvrir();</script>
-  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; }
+  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; if (location.hash === '#sans-alertes') document.getElementById('sans-alertes').open = true; }
   addEventListener('hashchange', voirPrix); voirPrix();
   document.querySelector('a[href="#prix"]').addEventListener('click', () => { document.querySelector('#prix details').open = true; });</script>
 </body>

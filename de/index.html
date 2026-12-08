@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Eltern wissen Bescheid</h3>
-        <p>Sofortige Meldung bei schweren Nachrichten, Abendbericht für die anderen. Die Meldungen sind diskret: Die Details lesen Sie auf dem geschützten Handy, mit Ihrem Code.</p>
+        <p>Sofortige Meldung bei schweren Nachrichten, Abendbericht für die anderen. Die Meldungen sind diskret: Die Details lesen Sie auf dem geschützten Handy, mit Ihrem Code. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">In einigen Ländern noch nicht verfügbar.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Schwer zu umgehen</h3>
@@ -99,6 +99,11 @@
           </tbody>
         </table>
         <p>Google Play zeigt den genauen Preis vor dem Kauf an.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>📵 Länder vorerst ohne Meldungen über das Internet</summary>
+        <p>Bahrain, Burkina Faso, Cabo Verde, Elfenbeinküste, Gabun, Ghana, Guinea, Jamaika, Kaimaninseln, Katar, Mauritius, Niger, Republik Kongo, Ruanda, Sambia, Simbabwe, Tansania, Tschad, Uganda.</p>
+        <p>In diesen Ländern verdeckt Cocorico die Nachrichten, aber die Eltern werden nicht aus der Ferne benachrichtigt, auch wenn das Kind oder der Teenager auf „Ich brauche Hilfe“ tippt. Art, App und Uhrzeit lesen Sie auf dem geschützten Handy, mit dem Code.</p>
       </details>
     </div>
 
@@ -236,6 +241,7 @@
         </ul>
         <p>Die Meldungen enthalten nie den Text der Nachrichten Ihres Kindes oder Teenagers, den Absender, Kontakte, Standort oder Fotos.</p>
         <p>Der Dienst ntfy erhält diese Meldungen, um sie weiterzuleiten. Wie jede Webseite sieht er die IP-Adresse des Handys. Mit seinen üblichen Einstellungen speichert er jede Meldung etwa 12 Stunden und kann sie über einen Google-Dienst (Firebase) zustellen. Wer den Namen des Kanals kennt, kann diese Meldungen lesen: Halten Sie ihn geheim. ntfy hat seine eigene Datenschutzerklärung (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>In einigen Ländern bietet Cocorico noch keine Meldungen über das Internet an. Dort wird keine Meldung gesendet, und der Dienst ntfy erhält nichts.</p>
         <p>Einmal am Tag lädt Cocorico außerdem die aktuelle Wortliste von GitHub (github.com) herunter. Dabei wird nichts gesendet: Wie bei jeder Webseite sieht GitHub nur die IP-Adresse des Handys. Jede Liste ist signiert: Cocorico lehnt eine Liste ab, die nicht von uns stammt.</p>
         <p>Abo: Es wird ausschließlich über Google Play bezahlt und verwaltet. Cocorico fragt Google Play vom Handy aus nur, ob ein Abo aktiv ist. Wir erhalten weder Ihre Bankdaten noch Ihren Namen noch Ihre E-Mail-Adresse: Wir haben keinen Server. Google Play hat seine eigene Datenschutzerklärung (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>Alter, in Ländern und Bundesstaaten, in denen das Gesetz es verlangt: Wählt jemand „Für mich“, fragt Cocorico bei Google Play die mit dem Konto des Handys verknüpfte Altersgruppe ab, um zu erfahren, ob die Person unter 18 ist. In diesem Fall muss ein Elternteil Cocorico einrichten. Die Antwort wird nicht gespeichert, nicht gesendet und für nichts anderes verwendet.</p>
@@ -276,7 +282,7 @@
   // Lien vers la confidentialité : la politique s'ouvre directement.
   function ouvrir() { if (location.hash === '#confidentialite') document.querySelector('#confidentialite + .faq details').open = true; }
   addEventListener('hashchange', ouvrir); ouvrir();</script>
-  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; }
+  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; if (location.hash === '#sans-alertes') document.getElementById('sans-alertes').open = true; }
   addEventListener('hashchange', voirPrix); voirPrix();
   document.querySelector('a[href="#prix"]').addEventListener('click', () => { document.querySelector('#prix details').open = true; });</script>
 </body>

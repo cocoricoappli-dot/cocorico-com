@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">I genitori vengono avvisati</h3>
-        <p>Avviso immediato per i messaggi gravi, riepilogo serale per gli altri. Gli avvisi sono discreti: i dettagli si leggono sul telefono protetto, con il tuo codice.</p>
+        <p>Avviso immediato per i messaggi gravi, riepilogo serale per gli altri. Gli avvisi sono discreti: i dettagli si leggono sul telefono protetto, con il tuo codice. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Non ancora disponibile in alcuni Paesi.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Difficile da aggirare</h3>
@@ -97,6 +97,11 @@
           </tbody>
         </table>
         <p>Google Play mostra il prezzo esatto prima dell'acquisto.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>📵 Paesi per ora senza avvisi via Internet</summary>
+        <p>Bahrein, Burkina Faso, Capo Verde, Ciad, Costa d'Avorio, Gabon, Ghana, Giamaica, Guinea, Isole Cayman, Mauritius, Niger, Qatar, Repubblica del Congo, Ruanda, Tanzania, Uganda, Zambia, Zimbabwe.</p>
+        <p>In questi Paesi Cocorico nasconde i messaggi, ma i genitori non vengono avvisati a distanza, anche se il bambino o ragazzo tocca «Ho bisogno di aiuto». Il tipo, l'app e l'ora si leggono sul telefono protetto, con il codice.</p>
       </details>
     </div>
 
@@ -232,6 +237,7 @@
         </ul>
         <p>Gli avvisi non contengono mai il testo dei messaggi del tuo bambino o ragazzo, il mittente, i suoi contatti, la sua posizione o le sue foto.</p>
         <p>Il servizio ntfy riceve questi avvisi per trasmetterli. Come qualsiasi pagina web, vede l'indirizzo IP del telefono. Con le sue impostazioni abituali conserva ogni avviso per circa 12 ore, e può usare un servizio di Google (Firebase) per consegnarlo. Chi conosce il nome del canale può leggere questi avvisi: tienilo segreto. ntfy ha una propria informativa sulla privacy (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>In alcuni Paesi Cocorico non offre ancora gli avvisi via Internet. In questo caso non viene inviato nessun avviso e il servizio ntfy non riceve nulla.</p>
         <p>Una volta al giorno, Cocorico scarica anche l'elenco di parole aggiornato da GitHub (github.com). Non viene inviato nulla: come per qualsiasi pagina web, GitHub vede solo l'indirizzo IP del telefono. Ogni elenco è firmato: Cocorico rifiuta un elenco che non proviene da noi.</p>
         <p>Abbonamento: è pagato e gestito unicamente da Google Play. Cocorico chiede solo a Google Play, dal telefono, se un abbonamento è attivo. Non riceviamo né i tuoi dati bancari, né il tuo nome, né il tuo indirizzo e-mail: non abbiamo server. Google Play ha una propria informativa sulla privacy (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>Età, nei paesi e negli Stati in cui la legge lo richiede: se qualcuno sceglie «Per me», Cocorico chiede a Google Play la fascia d'età legata all'account del telefono, per sapere se la persona ha meno di 18 anni. In questo caso, Cocorico deve essere installato da un genitore. La risposta non viene salvata, né inviata, né usata per altro.</p>
@@ -272,7 +278,7 @@
   // Lien vers la confidentialité : la politique s'ouvre directement.
   function ouvrir() { if (location.hash === '#confidentialite') document.querySelector('#confidentialite + .faq details').open = true; }
   addEventListener('hashchange', ouvrir); ouvrir();</script>
-  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; }
+  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; if (location.hash === '#sans-alertes') document.getElementById('sans-alertes').open = true; }
   addEventListener('hashchange', voirPrix); voirPrix();
   document.querySelector('a[href="#prix"]').addEventListener('click', () => { document.querySelector('#prix details').open = true; });</script>
 </body>

@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">부모에게 알려 줍니다</h3>
-        <p>심각한 메시지는 바로, 나머지는 저녁 요약으로 알려 드립니다. 알림에는 최소한의 내용만 담기며, 자세한 내용은 보호 중인 휴대전화에서 코드로 확인합니다.</p>
+        <p>심각한 메시지는 바로, 나머지는 저녁 요약으로 알려 드립니다. 알림에는 최소한의 내용만 담기며, 자세한 내용은 보호 중인 휴대전화에서 코드로 확인합니다. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">일부 국가에서는 아직 사용할 수 없습니다.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">우회하기 어렵습니다</h3>
@@ -84,6 +84,13 @@
       </div>
     </div>
 
+    <div class="faq" style="margin-top:18px">
+      <details id="sans-alertes">
+        <summary>📵 현재 인터넷 알림을 사용할 수 없는 국가</summary>
+        <p>가나, 가봉, 기니, 니제르, 르완다, 모리셔스, 바레인, 부르키나파소, 우간다, 자메이카, 잠비아, 짐바브웨, 차드, 카보베르데, 카타르, 케이맨 제도, 코트디부아르, 콩고공화국, 탄자니아.</p>
+        <p>이 국가에서는 Cocorico가 메시지를 숨기지만, 어린이나 청소년이 &quot;도움이 필요해요&quot;를 눌러도 부모에게 원격으로 알리지 않습니다. 유형, 앱, 시각은 보호 중인 휴대전화에서 코드로 확인합니다.</p>
+      </details>
+    </div>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="상처 주는 메시지가 오면? 아이가 읽기 전에 Cocorico의 수탉이 방패를 듭니다."></video>
@@ -216,6 +223,7 @@
         </ul>
         <p>알림에는 메시지 내용, 보낸 사람, 연락처, 위치, 사진이 절대 포함되지 않습니다.</p>
         <p>ntfy 서비스는 전달을 위해 이 알림을 받습니다. 모든 웹페이지와 마찬가지로 휴대전화의 IP 주소를 봅니다. 기본 설정에서는 각 알림을 약 12시간 보관하며, 전달을 위해 Google 서비스(Firebase)를 거칠 수 있습니다. 채널 이름을 아는 사람은 이 알림을 읽을 수 있으니 비밀로 유지하세요. ntfy에는 자체 개인정보처리방침이 있습니다(<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>일부 국가에서는 Cocorico가 아직 인터넷 알림을 제공하지 않습니다. 이 경우 알림이 전송되지 않으며 ntfy 서비스는 아무것도 받지 않습니다.</p>
         <p>Cocorico는 하루에 한 번 GitHub(github.com)에서 최신 단어 목록도 내려받습니다. 아무것도 보내지 않습니다. 다른 웹페이지와 마찬가지로 GitHub는 휴대전화의 IP 주소만 봅니다. 모든 목록은 서명되어 있으며, Cocorico는 저희가 만들지 않은 목록을 거부합니다.</p>
         <p>구독: 결제와 관리는 Google Play에서만 이루어집니다. Cocorico는 휴대전화에서 Google Play에 유효한 구독이 있는지만 확인합니다. 저희는 은행 정보, 이름, 이메일 주소를 받지 않습니다. 저희에게는 서버가 없습니다. Google Play에는 자체 개인정보처리방침이 있습니다(<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>나이(법률이 요구하는 국가와 주에서만): 누군가 &quot;나를 위해&quot;를 선택하면 Cocorico는 만 18세 미만인지 알기 위해 휴대전화 계정에 연결된 연령대를 Google Play에 요청합니다. 18세 미만이면 부모가 Cocorico를 설치해야 합니다. 이 답은 저장되거나 전송되지 않으며 다른 용도로 쓰이지 않습니다.</p>

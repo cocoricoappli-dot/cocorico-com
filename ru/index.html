@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Родитель узнаёт об этом</h3>
-        <p>О серьёзных сообщениях — сразу, об остальных — в вечерних итогах. Оповещения не раскрывают лишнего: подробности видны на защищённом телефоне, с вашим кодом.</p>
+        <p>О серьёзных сообщениях — сразу, об остальных — в вечерних итогах. Оповещения не раскрывают лишнего: подробности видны на защищённом телефоне, с вашим кодом. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">В некоторых странах пока недоступно.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Трудно обойти</h3>
@@ -95,6 +95,11 @@
           </tbody>
         </table>
         <p>В некоторых странах могут добавляться местные налоги. Google Play показывает точную цену до покупки.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>📵 Страны, где пока нет оповещений через интернет</summary>
+        <p>Бахрейн, Буркина-Фасо, Габон, Гана, Гвинея, Замбия, Зимбабве, Кабо-Верде, Каймановы острова, Катар, Кот-д'Ивуар, Маврикий, Нигер, Республика Конго, Руанда, Танзания, Уганда, Чад, Ямайка.</p>
+        <p>В этих странах Cocorico скрывает сообщения, но родитель не получает предупреждений на расстоянии, даже если ребёнок или подросток нажмёт «Мне нужна помощь». Тип, приложение и время видны на защищённом телефоне, с кодом.</p>
       </details>
     </div>
 
@@ -232,6 +237,7 @@
         </ul>
         <p>Оповещения никогда не содержат текста сообщений, отправителя, контактов, местоположения или фотографий.</p>
         <p>Служба ntfy получает эти оповещения, чтобы передать их. Как и любая веб-страница, она видит IP-адрес телефона. При обычных настройках она хранит каждое оповещение около 12 часов и может доставлять его через службу Google (Firebase). Тот, кто знает имя канала, может прочитать эти оповещения: держите его в секрете. У ntfy своя политика конфиденциальности (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>В некоторых странах Cocorico пока не предлагает оповещения через интернет. Там оповещения не отправляются, и служба ntfy ничего не получает.</p>
         <p>Раз в день Cocorico также скачивает обновлённый список слов с GitHub (github.com). Ничего не отправляется: как и при открытии любой веб-страницы, GitHub видит только IP-адрес телефона. Каждый список подписан: Cocorico отклоняет список, который пришёл не от нас.</p>
         <p>Подписка: её оплатой и управлением занимается только Google Play. Cocorico лишь спрашивает у Google Play с телефона, есть ли действующая подписка. Мы не получаем ни ваших банковских данных, ни имени, ни адреса электронной почты: у нас нет сервера. У Google Play своя политика конфиденциальности (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>Возраст — в странах и штатах, где этого требует закон: если кто-то выбирает «Для меня», Cocorico запрашивает у Google Play возрастной диапазон, связанный с аккаунтом телефона, чтобы узнать, младше ли человек 18 лет. Если да, Cocorico должен установить родитель. Ответ не сохраняется, не отправляется и не используется ни для чего другого.</p>
@@ -271,7 +277,7 @@
   // Lien vers la confidentialité : la politique s'ouvre directement.
   function ouvrir() { if (location.hash === '#confidentialite') document.querySelector('#confidentialite + .faq details').open = true; }
   addEventListener('hashchange', ouvrir); ouvrir();</script>
-  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; }
+  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; if (location.hash === '#sans-alertes') document.getElementById('sans-alertes').open = true; }
   addEventListener('hashchange', voirPrix); voirPrix();
   document.querySelector('a[href="#prix"]').addEventListener('click', () => { document.querySelector('#prix details').open = true; });</script>
 </body>

@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Los padres reciben un aviso</h3>
-        <p>Alerta inmediata para los mensajes graves, resumen de la noche para los demás. Las alertas son discretas: los detalles se leen en el teléfono protegido, con su código.</p>
+        <p>Alerta inmediata para los mensajes graves, resumen de la noche para los demás. Las alertas son discretas: los detalles se leen en el teléfono protegido, con su código. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Todavía no disponible en algunos países.</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Difícil de esquivar</h3>
@@ -111,6 +111,11 @@
           </tbody>
         </table>
         <p>En algunos países pueden añadirse impuestos locales. Google Play muestra el precio exacto antes de la compra.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>📵 Países sin alertas por Internet por ahora</summary>
+        <p>Baréin, Burkina Faso, Cabo Verde, Catar, Chad, Costa de Marfil, Gabón, Ghana, Guinea, Islas Caimán, Jamaica, Mauricio, Níger, República del Congo, Ruanda, Tanzania, Uganda, Zambia, Zimbabue.</p>
+        <p>En estos países, Cocorico oculta los mensajes, pero los padres no reciben avisos a distancia, aunque el niño o adolescente toque «Necesito ayuda». El tipo, la aplicación y la hora se leen en el teléfono protegido, con el código.</p>
       </details>
     </div>
 
@@ -250,6 +255,7 @@
         </ul>
         <p>Las alertas nunca contienen el texto de los mensajes del niño o adolescente, ni el remitente, ni sus contactos, ni su ubicación, ni sus fotos.</p>
         <p>El servicio ntfy recibe estas alertas para transmitirlas. Como cualquier página web, ve la dirección IP del teléfono. Con sus ajustes habituales, guarda cada alerta unas 12 horas, y puede usar un servicio de Google (Firebase) para entregarla. Quien conozca el nombre del canal puede leer estas alertas: manténgalo en secreto. ntfy tiene su propia política de privacidad (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>En algunos países, Cocorico todavía no ofrece las alertas por Internet. En ese caso no se envía ninguna alerta y el servicio ntfy no recibe nada.</p>
         <p>Cocorico también descarga, una vez al día, la lista de palabras actualizada desde GitHub (github.com). No se envía nada: como con cualquier página web, GitHub solo ve la dirección IP del teléfono. Cada lista está firmada: Cocorico rechaza una lista que no venga de nosotros.</p>
         <p>Suscripción: la cobra y la gestiona únicamente Google Play. Cocorico solo pregunta a Google Play, desde el teléfono, si hay una suscripción activa. No recibimos ni sus datos bancarios, ni su nombre, ni su correo electrónico: no tenemos servidor. Google Play tiene su propia política de privacidad (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
         <p>Edad, en los países y estados donde la ley lo exige: si alguien elige «Es para mí», Cocorico pide a Google Play el tramo de edad vinculado a la cuenta del teléfono, para saber si la persona tiene menos de 18 años. En ese caso, un padre o una madre debe instalar Cocorico. La respuesta no se guarda, ni se envía, ni se usa para nada más.</p>
@@ -290,7 +296,7 @@
   // Lien vers la confidentialité : la politique s'ouvre directement.
   function ouvrir() { if (location.hash === '#confidentialite') document.querySelector('#confidentialite + .faq details').open = true; }
   addEventListener('hashchange', ouvrir); ouvrir();</script>
-  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; }
+  <script>function voirPrix() { if (location.hash === '#prix') document.querySelector('#prix details').open = true; if (location.hash === '#sans-alertes') document.getElementById('sans-alertes').open = true; }
   addEventListener('hashchange', voirPrix); voirPrix();
   document.querySelector('a[href="#prix"]').addEventListener('click', () => { document.querySelector('#prix details').open = true; });</script>
 </body>

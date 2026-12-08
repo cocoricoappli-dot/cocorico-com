@@ -72,7 +72,7 @@
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">保護者にお知らせします</h3>
-        <p>重大なメッセージはすぐに、それ以外は夜のまとめで。通知の内容は最小限で、詳細は守られているスマホでコードを使って確認します。</p>
+        <p>重大なメッセージはすぐに、それ以外は夜のまとめで。通知の内容は最小限で、詳細は守られているスマホでコードを使って確認します。 <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">一部の国ではまだ使えません。</a></p>
       </div>
       <div class="carte">
         <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">簡単には回避できません</h3>
@@ -84,6 +84,13 @@
       </div>
     </div>
 
+    <div class="faq" style="margin-top:18px">
+      <details id="sans-alertes">
+        <summary>📵 現在インターネット通知を使えない国</summary>
+        <p>ウガンダ、ガーナ、カーボベルデ、カタール、ガボン、ギニア、ケイマン諸島、コートジボワール、コンゴ共和国、ザンビア、ジャマイカ、ジンバブエ、タンザニア、チャド、ニジェール、バーレーン、ブルキナファソ、モーリシャス、ルワンダ。</p>
+        <p>これらの国では、Cocoricoはメッセージを隠しますが、子どもや10代の若者が「助けてほしい」を押しても、離れた場所にいる保護者には通知されません。種類、アプリ、時刻は、守られているスマホでコードを使って確認します。</p>
+      </details>
+    </div>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="傷つくメッセージが届いたら？ お子さまが読む前に、Cocoricoのおんどりが盾を構えます。"></video>
@@ -216,6 +223,7 @@
         </ul>
         <p>通知に、メッセージの内容、送り主、連絡先、位置情報、写真が含まれることは決してありません。</p>
         <p>ntfyは転送のためにこれらの通知を受け取ります。どのウェブページとも同じように、スマホのIPアドレスが見えます。通常の設定では各通知を約12時間保存し、配信のためにGoogleのサービス（Firebase）を通すことがあります。チャンネル名を知っている人はこれらの通知を読めるため、秘密にしてください。ntfyには独自のプライバシーポリシーがあります（<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>）。</p>
+        <p>一部の国では、Cocoricoはまだインターネット通知を提供していません。その場合、通知は送られず、ntfyには何も届きません。</p>
         <p>Cocoricoは1日1回、GitHub（github.com）から最新の言葉のリストもダウンロードします。何も送信しません。他のウェブページと同じく、GitHubに見えるのはスマホのIPアドレスだけです。リストにはすべて署名があり、私たちが作ったものでないリストをCocoricoは受け付けません。</p>
         <p>定期購入：支払いと管理はGoogle Playだけが行います。Cocoricoは、有効な定期購入があるかどうかをスマホからGoogle Playに確認するだけです。私たちは銀行情報、お名前、メールアドレスを受け取りません。私たちにはサーバーがありません。Google Playには独自のプライバシーポリシーがあります（<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>）。</p>
         <p>年齢（法律で求められる国や州のみ）：「自分のため」が選ばれた場合、Cocoricoは18歳未満かどうかを確かめるため、スマホのアカウントに結び付いた年齢層をGoogle Playに問い合わせます。18歳未満の場合は、保護者がCocoricoを設定する必要があります。この回答が保存、送信されたり、他の目的に使われたりすることはありません。</p>
