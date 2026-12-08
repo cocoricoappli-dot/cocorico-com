@@ -1,0 +1,262 @@
+:root {
+  --bleu: #0A5DC0;
+  --bleu-nuit: #000C6E;
+  --ciel: #6BBEEC;
+  --rouge: #EF4135; /* alertes seulement */
+  --or: #D9A441;
+  --rouge-trait: #D62B2B; /* crête du coq : trait des titres, toujours cerclé d'or */
+  --fond: #F3F7FD;
+  --texte: #26344A;
+  --pale: #DCE8F7;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; overflow-y: scroll; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.bande { display: none; }
+header {
+  background: linear-gradient(135deg, #000C6E 0%, #01248E 28%, #0A5DC0 58%, #2F93D6 85%, #6BBEEC 100%);
+  color: #fff;
+}
+.entete {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 40px 16px 48px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.entete picture { display: block; flex: 0 0 auto; width: 330px; height: 420px; }
+/* Coq au pigeon : plus grand (le pigeon au-dessus de sa tête le fait paraître petit) */
+.entete picture.grand { width: 370px; height: 500px; }
+.entete img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.entete .titres { flex: 1 1 320px; }
+h1 {
+  font-size: clamp(2.4rem, 7vw, 4rem);
+  font-weight: 900;
+  letter-spacing: .04em;
+  margin: 0;
+  line-height: 1.05;
+}
+.slogan { color: #F3D08A; font-style: italic; font-weight: 700; font-size: 1.35rem; margin: 10px 0 18px; }
+/* Titres surlignés : trait rouge cerclé d'or, de la largeur exacte du titre */
+h1, h2 { width: fit-content; }
+h1::after { content: ""; display: block; height: 7px; margin-top: 8px; background: var(--rouge-trait); border: 2px solid var(--or); border-radius: 4px; }
+.trait { display: none; }
+.entete p { margin: 0 0 8px; font-size: 1.1rem; }
+.bouton {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 12px 24px;
+  border-radius: 28px;
+  background: #fff;
+  color: var(--bleu-nuit);
+  font-weight: 700;
+  text-decoration: none;
+}
+.bouton.inactif { opacity: .75; cursor: default; }
+main { max-width: 980px; margin: 0 auto; padding: 32px 16px 48px; }
+h2 { color: var(--bleu-nuit); font-size: 1.6rem; margin: 36px 0 6px; }
+h2::after { content: ""; display: block; height: 8px; background: var(--rouge-trait); border: 2px solid var(--or); border-radius: 4px; margin-top: 6px; }
+h3 { color: var(--bleu-nuit); margin: 0 0 6px; font-size: 1.15rem; }
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
+.carte { background: #fff; border: 2px solid var(--pale); border-radius: 20px; padding: 20px; }
+.carte p { margin: 0; }
+.encadre { background: #fff; border-left: 6px solid var(--bleu); border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
+.aide { border-left-color: var(--rouge); }
+a { color: var(--bleu); }
+.politique { background: #fff; border: 2px solid var(--pale); border-radius: 20px; padding: 8px 24px 24px; }
+.politique ul { padding-left: 22px; }
+footer { background: var(--bleu-nuit); color: #DCE8F7; text-align: center; padding: 24px 16px; font-size: .95rem; }
+footer a { color: #fff; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .entete { padding: 28px 16px 36px; gap: 16px; text-align: center; }
+  .entete h1 { margin-left: auto; margin-right: auto; }
+}
+
+/* Menu du haut */
+.menu { max-width: 980px; margin: 0 auto; padding: 10px 16px 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 6px; }
+.menu a { color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; padding: 6px 12px; border-radius: 18px; }
+.menu a:hover { background: rgba(255,255,255,.14); }
+.menu a[aria-current="page"] { background: #fff; color: var(--bleu-nuit); }
+
+/* Questions fréquentes */
+.faq { display: grid; gap: 10px; }
+.faq details { background: #fff; border: 2px solid var(--pale); border-radius: 16px; padding: 0 20px; }
+.faq summary { cursor: pointer; list-style: none; padding: 16px 0; font-weight: 700; color: var(--bleu-nuit); font-size: 1.08rem; display: flex; gap: 10px; align-items: baseline; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "▸"; color: var(--or); flex: 0 0 auto; transition: transform .15s; }
+.faq details[open] summary::before { transform: rotate(90deg); }
+.faq details[open] { border-color: #B9D0EE; }
+.faq details p { margin: 0 0 14px; }
+
+/* Contact */
+.adresse { font-size: 1.3rem; font-weight: 700; margin: 0 0 10px; overflow-wrap: anywhere; }
+.carte.lien { display: block; color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+.carte.lien:hover { border-color: var(--bleu); transform: translateY(-2px); }
+.souligne { text-decoration: underline; }
+.note { font-size: .95rem; color: #4B5B73; margin-top: 18px; }
+
+@media (max-width: 600px) {
+  .menu { justify-content: center; }
+  .menu a { font-size: .9rem; padding: 6px 10px; }
+}
+
+/* Bandeau identique sur toutes les pages */
+@media (min-width: 721px) {
+  .entete { min-height: 534px; flex-wrap: nowrap; }
+  .entete .titres { align-self: center; padding-top: 0; }
+}
+@media (max-width: 720px) {
+  .entete picture { width: 260px; height: 330px; }
+  .entete picture.grand { width: 300px; height: 400px; }
+  .entete .titres { flex-basis: 100%; min-height: 300px; text-align: center; }
+  .entete h1 { margin-left: auto; margin-right: auto; }
+}
+
+/* Exemples de situations */
+.intro { font-size: 1.08rem; }
+.situation { margin-top: 8px; }
+.etapes { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: 14px; margin-top: 14px; }
+.etape { background: #fff; border: 2px solid var(--pale); border-radius: 18px; padding: 18px; }
+.etape p { margin: 0; }
+.etape.alerte { background: #F6F9FF; border-color: #B9D0EE; }
+.notif { background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,12,110,.12); padding: 10px 14px; margin: 8px 0; font-size: .93rem; line-height: 1.45; }
+.notif strong { display: block; color: var(--bleu-nuit); margin-bottom: 2px; }
+.notif span { color: #4B5B73; }
+.petit { font-size: .92rem; color: #4B5B73; margin-top: 8px !important; }
+@media (max-width: 860px) { .etapes { grid-template-columns: 1fr; } }
+
+.petit-prix { font-size: .95rem; margin-top: 10px !important; opacity: .9; }
+
+/* Maquettes de téléphone (situations) */
+.scene { display: grid; grid-template-columns: 250px 1fr; gap: 18px; align-items: start; margin-top: 14px; }
+.scene .etapes { margin-top: 0; grid-template-columns: 1fr 1fr; }
+.scene .etape.alerte { grid-column: 1 / -1; }
+.tel { background: #121A2E; border-radius: 34px; padding: 9px; box-shadow: 0 6px 22px rgba(0,12,110,.22); }
+.ecran { background: #ECE5DD; border-radius: 26px; overflow: hidden; min-height: 430px; display: flex; flex-direction: column; font-size: .84rem; line-height: 1.35; }
+.barre { padding: 20px 12px 9px; color: #fff; font-weight: 700; display: flex; gap: 8px; align-items: center; background: #075E54; }
+.barre i { width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.35); flex: 0 0 auto; font-style: normal; display: grid; place-items: center; font-size: .8rem; }
+.barre small { display: block; font-weight: 400; opacity: .85; font-size: .72rem; }
+.sms .ecran { background: #fff; } .sms .barre { background: #1A73E8; }
+.tt .ecran { background: #fff; } .tt .barre { background: #000; }
+.insta .ecran { background: #fff; } .insta .barre { background: linear-gradient(90deg, #833AB4, #E1306C, #F77737); }
+.discord .ecran { background: #313338; color: #DBDEE1; } .discord .barre { background: #1E1F22; }
+.appli .ecran { background: var(--fond); } .appli .barre { background: var(--bleu-nuit); }
+.fil { padding: 10px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.bulle { max-width: 84%; padding: 7px 11px; border-radius: 14px; background: #fff; box-shadow: 0 1px 1px rgba(0,0,0,.12); color: #1B1B1B; }
+.sms .bulle { background: #F1F3F4; box-shadow: none; }
+.bulle.moi { align-self: flex-end; background: #DCF8C6; }
+.sms .bulle.moi { background: #1A73E8; color: #fff; }
+.bulle .qui { display: block; font-size: .72rem; font-weight: 700; color: #C2185B; }
+.masque { display: flex; align-items: center; gap: 8px; background: var(--bleu) !important; color: #fff !important; font-weight: 700;
+  border-radius: 12px; box-shadow: inset 0 -3px 0 var(--or) !important; padding: 5px 14px 7px 5px; width: fit-content; min-width: 140px; line-height: 1.1; }
+.masque img { width: 36px; height: 36px; flex: 0 0 auto; }
+.jour { align-self: center; font-size: .7rem; color: #54656F; background: rgba(255,255,255,.8); border-radius: 8px; padding: 2px 8px; }
+.discord .jour { background: transparent; color: #949BA4; }
+.com { display: flex; gap: 8px; align-items: flex-start; }
+.com > i { width: 26px; height: 26px; border-radius: 50%; flex: 0 0 auto; background: #C9D3E0; }
+.com b { display: block; font-size: .72rem; color: #6B7280; font-weight: 600; }
+.discord .com b { color: #F2F3F5; }
+.btn-maquette { display: block; text-align: center; border-radius: 22px; padding: 10px; font-weight: 700; margin: 4px 6px; }
+.btn-maquette.rouge { border: 2px solid var(--rouge-trait); color: var(--rouge-trait); background: #fff; }
+.btn-maquette.plein { background: var(--rouge-trait); color: #fff; }
+.carte-maquette { background: #fff; border-radius: 16px; padding: 12px; margin: 4px 6px; color: var(--texte); }
+.doigt { text-align: center; font-size: 1.4rem; margin-top: -4px; }
+@media (max-width: 860px) {
+  .scene { grid-template-columns: 1fr; }
+  .tel { width: 270px; margin: 0 auto; }
+  .scene .etapes { grid-template-columns: 1fr; }
+}
+
+/* Encarts parents / pour vous */
+.pour-vous { background: linear-gradient(135deg, #FFF8E8, #FFFFFF); border: 2px solid #F0D9A6; border-radius: 20px; padding: 18px 22px; margin: 24px 0; }
+.pour-vous h3 { font-size: 1.3rem; }
+.pour-vous p { margin: 6px 0; }
+.cartes.parents .carte ul { margin: 6px 0 0; padding-left: 20px; }
+.cartes.parents .carte li { margin: 3px 0; }
+
+/* Menu : « Et pour vous ? » s'étire en « Et pour vous, les adultes ? » au survol */
+.menu .etire { display: inline-block; max-width: 0; overflow: hidden; white-space: nowrap; vertical-align: bottom;
+  opacity: 0; transition: max-width .45s ease, opacity .3s ease; }
+.menu a:hover .etire, .menu a:focus-visible .etire, .menu a[aria-current="page"] .etire { max-width: 8em; opacity: 1; }
+
+/* Coq au pigeon (Exemples) : il dépasse vers le haut, par-dessus le menu, pour que le bandeau
+   garde la même hauteur que sur les autres pages. Les clics traversent l'image vers le menu. */
+.entete picture.grand { margin-top: -80px; position: relative; z-index: 2; pointer-events: none; }
+@media (max-width: 720px) { .entete picture.grand { margin-top: -70px; } }
+
+/* Scènes animées (vidéos en boucle sur carte blanche) */
+.scene-video { background: #fff; border: 2px solid var(--pale); border-radius: 24px; padding: 10px 10px 4px; max-width: 720px; margin: 30px auto; }
+.scene-video video { display: block; width: 100%; height: auto; aspect-ratio: 790 / 454; border-radius: 16px; background: #fff; }
+/* Test : scène vidéo dans le bandeau, coq au pigeon sous l'intro (page Exemples) */
+/* Même hauteur de coq (tête-pieds) sur tous les bandeaux : 386 px sur ordinateur, 260 px sur téléphone. --r = largeur de l image / hauteur du coq */
+.entete .entete-video { --r: 1.2545; flex: 0 0 min(calc(386px * var(--r)), calc(100vw - 420px)); max-width: 100%; margin: 0; }
+@media (min-width: 721px) { .entete { max-width: 1180px; } }
+.entete .entete-video.grande { --r: 1.8302; }
+.entete .entete-video.adultes { --r: 1.7937; }
+.entete .entete-video.perplexe { --r: 1.0889; }
+.entete .entete-video.accueil { --r: 1.2545; }
+.entete picture.telephone { width: 281px; height: 416px; }
+.entete .entete-video.confid { --r: 0.94; } /* plan large en boucle : coq de la même taille qu'avant */
+.entete .entete-video.smartphone { --r: 0.8230; }
+.coq-intro.coq-faq { margin: 24px auto 8px; width: 280px; height: 355px; }
+@media (max-width: 720px) { .coq-intro.coq-faq { width: 230px; height: 290px; } }
+.entete .entete-video video, .entete .entete-video img { display: block; width: 100%; height: auto; object-fit: contain; background: transparent; }
+.coq-intro { display: block; width: 370px; height: 470px; margin: 4px auto 0; }
+.coq-intro img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 720px) { .entete .entete-video { flex-basis: min(calc(260px * var(--r)), 100%); } .entete picture.telephone { width: 190px; height: 280px; } .coq-intro { width: 290px; height: 370px; } }
+.video-tr { max-width: 520px; margin: 24px auto 8px; }
+.video-tr video, .video-tr img { display: block; width: 100%; height: auto; }
+.scene-video.dans-grille { margin: 0; max-width: none; display: flex; flex-direction: column; justify-content: center; }
+.scene-video.dans-grille video { aspect-ratio: 840 / 576; }
+@media (min-width: 600px) { .scene-video.dans-grille { grid-column: span 2; } }
+.scene-video figcaption { text-align: center; color: #4B5B73; font-size: .95rem; font-style: italic; margin: 6px 14px 10px; text-wrap: balance; }
+
+/* Drapeaux des langues, six par ligne (la première s'arrête à l'italien), en haut de l'accueil et des pages /accueil/<langue>/ */
+.langues { padding: 12px 14px 0; display: grid; grid-template-columns: repeat(6, max-content); justify-content: start; gap: 4px 8px; }
+.langues a { display: block; padding: 3px; border: 2px solid transparent; border-radius: 8px; transition: transform .15s; }
+.langues a:hover { transform: scale(1.15); }
+.langues a[aria-current="page"] { border-color: #F3D08A; }
+.langues img { display: block; width: 36px; height: 24px; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+@media (max-width: 600px) { .langues { justify-content: center; gap: 4px; } .langues img { width: 33px; height: 22px; } }
+.une-page .aide ul { margin: 8px 0 0; padding-inline-start: 22px; }
+.une-page .faq h3 { margin-top: 18px; }
+.une-page h2 { scroll-margin-top: 12px; }
+html:lang(ko) body { word-break: keep-all; }
+/* Hébreu et arabe : de droite à gauche */
+[dir="rtl"] .encadre { border-left: 0; border-right: 6px solid var(--rouge); }
+[dir="rtl"] .faq summary::before { content: "◂"; }
+[dir="rtl"] .faq details[open] summary::before { transform: rotate(-90deg); }
+/* Grand écran : drapeaux sur la ligne du menu, pour que le bandeau garde la même hauteur que les autres pages */
+@media (min-width: 1160px) {
+  header { position: relative; }
+  .langues { position: absolute; top: 12px; inset-inline-start: 14px; margin: 0; padding: 0; gap: 2px; }
+  .langues a { padding: 2px; }
+  .langues img { width: 30px; height: 20px; }
+}
+.une-page .aide a { white-space: nowrap; }
+/* Prix par pays */
+.petit-prix a { color: inherit; font-weight: 700; }
+#prix { scroll-margin-top: 80px; }
+.prix { width: 100%; border-collapse: collapse; margin: 0 0 14px; font-variant-numeric: tabular-nums; }
+.prix th, .prix td { text-align: start; padding: 8px 6px; border-bottom: 1px solid var(--pale); }
+.prix tbody th { font-weight: 400; }
+.prix thead th { color: var(--bleu-nuit); }
+.prix td, .prix th + th { text-align: end; white-space: nowrap; }
+
+/* Petits dessins de l'appli, à la place des émoticônes */
+.picto { display: inline-block; width: 1.5em; height: 1.5em; vertical-align: -0.4em; margin-inline-end: .35em; }
+h3:has(> .picto) { display: flex; align-items: center; line-height: 1.25; }
+h3 .picto { flex: none; width: 2.5em; height: 2.5em; margin-inline-end: .5em; }
+.etapes h3 .picto { width: 2em; height: 2em; }
+.picto.sos { width: 2em; height: 2em; vertical-align: -0.65em; }
