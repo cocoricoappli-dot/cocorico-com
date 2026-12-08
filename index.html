@@ -42,8 +42,8 @@ nav img{display:block;margin:0 auto 6px;width:72px;height:48px;border-radius:6px
   <h1>COCORICO</h1>
   <p class="slogan" lang="en" dir="auto">Hate stays outside.</p>
   <nav aria-label="Choose your language">
-    <a href="en/" lang="en" hreflang="en" data-slogan="Hate stays outside."><img src="drapeaux/gb.svg" alt="" width="72" height="48"><span>English</span></a>
     <a href="https://applicocorico.fr/" lang="fr" hreflang="fr" data-slogan="La haine reste dehors."><img src="drapeaux/fr.svg" alt="" width="72" height="48"><span>Français</span></a>
+    <a href="en/" lang="en" hreflang="en" data-slogan="Hate stays outside."><img src="drapeaux/gb.svg" alt="" width="72" height="48"><span>English</span></a>
     <a href="es/" lang="es" hreflang="es" data-slogan="El odio se queda fuera."><img src="drapeaux/es.svg" alt="" width="72" height="48"><span>Español</span></a>
     <a href="pt/" lang="pt" hreflang="pt" data-slogan="O ódio fica do lado de fora."><img src="drapeaux/pt.svg" alt="" width="72" height="48"><span>Português</span></a>
     <a href="de/" lang="de" hreflang="de" data-slogan="Der Hass bleibt draußen."><img src="drapeaux/de.svg" alt="" width="72" height="48"><span>Deutsch</span></a>
@@ -58,7 +58,7 @@ nav img{display:block;margin:0 auto 6px;width:72px;height:48px;border-radius:6px
 // La langue du visiteur est entourée d'or ; le slogan suit le drapeau survolé
 const L=[...document.querySelectorAll('nav a')],P=document.querySelector('.slogan'),dit=a=>{P.textContent=a.dataset.slogan;P.lang=a.lang};
 const pref=(navigator.languages||[navigator.language]).map(x=>x.slice(0,2).toLowerCase().replace('iw','he'));
-const m=pref.map(c=>L.find(a=>a.lang===c)).find(Boolean)||L[0];m.classList.add('mien');dit(m);
+const m=pref.map(c=>L.find(a=>a.lang===c)).find(Boolean)||L.find(a=>a.lang==='en');m.classList.add('mien');dit(m);
 for(const a of L){a.addEventListener('mouseenter',()=>dit(a));a.addEventListener('focus',()=>dit(a));a.addEventListener('mouseleave',()=>dit(m))}
 </script>
 </body>
