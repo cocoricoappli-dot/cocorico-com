@@ -94,6 +94,47 @@
   </header>
 
   <main>
+    <h2 id="niveaux">Три уровня — выбираете вы</h2>
+    <p>Уровень определяет, что остановит щит. Его можно изменить в любое время.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="Уровень защиты">
+        <button type="button" aria-pressed="false"><b>1</b><strong>Только тяжёлые оскорбления</strong><span>расизм, гомофобия, сексизм, угрозы</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>Оскорбления</strong><span>+ оскорбления и насмешки над внешностью (советуем)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>Всё грубое</strong><span>+ грубые слова</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Угрозы</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Расизм</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Оскорбления</span><div class="envoi"><span class="clair">Ты такой тупой</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Насмешки над внешностью</span><div class="envoi"><span class="clair">Ты такой страшный</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">Грубые слова</span><div class="envoi"><span class="clair">Дерьмо, автобус ушёл</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">Обычное сообщение</span><div class="envoi"><span class="clair">Увидимся в субботу?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="Уровень {n}: скрыто сообщений — {m} из {t}.">Уровень 2: скрыто сообщений — 4 из 6.</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" id="prix" style="margin-top:18px">
+      <details>
+        <summary>Цена в каждой стране</summary>
+        <table class="prix">
+          <thead><tr><th scope="col">Страна</th><th scope="col">В месяц</th><th scope="col">В год</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Казахстан</th><td><bdi>1 190 KZT</bdi></td><td><bdi>11 990 KZT</bdi></td></tr>
+            <tr><th scope="row">Кыргызстан</th><td><bdi>1,09 $</bdi></td><td><bdi>10,99 $</bdi></td></tr>
+          </tbody>
+        </table>
+        <p>В некоторых странах могут добавляться местные налоги. Google Play показывает точную цену до покупки.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>Страны, где пока нет оповещений через интернет</summary>
+        <p>Бахрейн, Буркина-Фасо, Габон, Гана, Гвинея, Замбия, Зимбабве, Кабо-Верде, Каймановы острова, Катар, Кот-д'Ивуар, Маврикий, Нигер, Республика Конго, Руанда, Танзания, Уганда, Чад, Ямайка.</p>
+        <p>В этих странах Cocorico скрывает сообщения, но родитель не получает предупреждений на расстоянии, даже если ребёнок или подросток нажмёт «Мне нужна помощь». Тип, приложение и время видны на защищённом телефоне, с кодом.</p>
+      </details>
+    </div>
+
     <h2>Что делает Cocorico</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,47 +162,6 @@
         <p>Сообщения сравниваются на телефоне. Их текст никогда не сохраняется и не отправляется. Без рекламы, без трекеров, без искусственного интеллекта.</p>
       </div>
     </div>
-
-    <div class="faq" id="prix" style="margin-top:18px">
-      <details>
-        <summary>Цена в каждой стране</summary>
-        <table class="prix">
-          <thead><tr><th scope="col">Страна</th><th scope="col">В месяц</th><th scope="col">В год</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Казахстан</th><td><bdi>1 190 KZT</bdi></td><td><bdi>11 990 KZT</bdi></td></tr>
-            <tr><th scope="row">Кыргызстан</th><td><bdi>1,09 $</bdi></td><td><bdi>10,99 $</bdi></td></tr>
-          </tbody>
-        </table>
-        <p>В некоторых странах могут добавляться местные налоги. Google Play показывает точную цену до покупки.</p>
-      </details>
-      <details id="sans-alertes">
-        <summary>Страны, где пока нет оповещений через интернет</summary>
-        <p>Бахрейн, Буркина-Фасо, Габон, Гана, Гвинея, Замбия, Зимбабве, Кабо-Верде, Каймановы острова, Катар, Кот-д'Ивуар, Маврикий, Нигер, Республика Конго, Руанда, Танзания, Уганда, Чад, Ямайка.</p>
-        <p>В этих странах Cocorico скрывает сообщения, но родитель не получает предупреждений на расстоянии, даже если ребёнок или подросток нажмёт «Мне нужна помощь». Тип, приложение и время видны на защищённом телефоне, с кодом.</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">Три уровня — выбираете вы</h2>
-    <p>Уровень определяет, что остановит щит. Его можно изменить в любое время.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="Уровень защиты">
-        <button type="button" aria-pressed="false"><b>1</b><strong>Только тяжёлые оскорбления</strong><span>расизм, гомофобия, сексизм, угрозы</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>Оскорбления</strong><span>+ оскорбления и насмешки над внешностью (советуем)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>Всё грубое</strong><span>+ грубые слова</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Угрозы</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Расизм</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Оскорбления</span><div class="envoi"><span class="clair">Ты такой тупой</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Насмешки над внешностью</span><div class="envoi"><span class="clair">Ты такой страшный</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">Грубые слова</span><div class="envoi"><span class="clair">Дерьмо, автобус ушёл</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">Обычное сообщение</span><div class="envoi"><span class="clair">Увидимся в субботу?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Сообщение<br>скрыто</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="Уровень {n}: скрыто сообщений — {m} из {t}.">Уровень 2: скрыто сообщений — 4 из 6.</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="Пришло обидное сообщение? Петушок Cocorico поднимает щит раньше, чем ребёнок или подросток его прочтёт."></video>

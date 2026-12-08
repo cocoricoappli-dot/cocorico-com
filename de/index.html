@@ -94,6 +94,51 @@
   </header>
 
   <main>
+    <h2 id="niveaux">Drei Stufen, Sie entscheiden</h2>
+    <p>Die Stufe bestimmt, was der Schild aufhält. Sie können sie jederzeit ändern.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="Schutzstufe">
+        <button type="button" aria-pressed="false"><b>1</b><strong>Nur schwere Beleidigungen</strong><span>Rassismus, Homophobie, Sexismus, Drohungen</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>Beleidigungen</strong><span>+ Beleidigungen und Spott über das Aussehen (empfohlen)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>Alles Vulgäre</strong><span>+ Kraftausdrücke</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Drohungen</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Rassismus</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Beleidigungen</span><div class="envoi"><span class="clair">Du bist so dumm</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Spott über das Aussehen</span><div class="envoi"><span class="clair">Du bist so hässlich</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">Kraftausdrücke</span><div class="envoi"><span class="clair">Scheiße, Bus verpasst</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">Normale Nachricht</span><div class="envoi"><span class="clair">Sehen wir uns Samstag?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="Stufe {n}: {m} von {t} Nachrichten verdeckt.">Stufe 2: 4 von 6 Nachrichten verdeckt.</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" id="prix" style="margin-top:18px">
+      <details>
+        <summary>Preis in jedem Land</summary>
+        <table class="prix">
+          <thead><tr><th scope="col">Land</th><th scope="col">Pro Monat</th><th scope="col">Pro Jahr</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Belgien</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
+            <tr><th scope="row">Deutschland</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
+            <tr><th scope="row">Liechtenstein</th><td><bdi>3 CHF</bdi></td><td><bdi>30 CHF</bdi></td></tr>
+            <tr><th scope="row">Luxemburg</th><td><bdi>3,49 €</bdi></td><td><bdi>34,99 €</bdi></td></tr>
+            <tr><th scope="row">Österreich</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
+            <tr><th scope="row">Schweiz</th><td><bdi>2,80 CHF</bdi></td><td><bdi>28 CHF</bdi></td></tr>
+          </tbody>
+        </table>
+        <p>Google Play zeigt den genauen Preis vor dem Kauf an.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>Länder vorerst ohne Meldungen über das Internet</summary>
+        <p>Bahrain, Burkina Faso, Cabo Verde, Elfenbeinküste, Gabun, Ghana, Guinea, Jamaika, Kaimaninseln, Katar, Mauritius, Niger, Republik Kongo, Ruanda, Sambia, Simbabwe, Tansania, Tschad, Uganda.</p>
+        <p>In diesen Ländern verdeckt Cocorico die Nachrichten, aber die Eltern werden nicht aus der Ferne benachrichtigt, auch wenn das Kind oder der Teenager auf „Ich brauche Hilfe“ tippt. Art, App und Uhrzeit lesen Sie auf dem geschützten Handy, mit dem Code.</p>
+      </details>
+    </div>
+
     <h2>Was Cocorico macht</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,51 +166,6 @@
         <p>Die Nachrichten werden auf dem Handy verglichen. Ihr Text wird nie gespeichert oder gesendet. Keine Werbung, keine Tracker, keine künstliche Intelligenz.</p>
       </div>
     </div>
-
-    <div class="faq" id="prix" style="margin-top:18px">
-      <details>
-        <summary>Preis in jedem Land</summary>
-        <table class="prix">
-          <thead><tr><th scope="col">Land</th><th scope="col">Pro Monat</th><th scope="col">Pro Jahr</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Belgien</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
-            <tr><th scope="row">Deutschland</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
-            <tr><th scope="row">Liechtenstein</th><td><bdi>3 CHF</bdi></td><td><bdi>30 CHF</bdi></td></tr>
-            <tr><th scope="row">Luxemburg</th><td><bdi>3,49 €</bdi></td><td><bdi>34,99 €</bdi></td></tr>
-            <tr><th scope="row">Österreich</th><td><bdi>3,59 €</bdi></td><td><bdi>35,90 €</bdi></td></tr>
-            <tr><th scope="row">Schweiz</th><td><bdi>2,80 CHF</bdi></td><td><bdi>28 CHF</bdi></td></tr>
-          </tbody>
-        </table>
-        <p>Google Play zeigt den genauen Preis vor dem Kauf an.</p>
-      </details>
-      <details id="sans-alertes">
-        <summary>Länder vorerst ohne Meldungen über das Internet</summary>
-        <p>Bahrain, Burkina Faso, Cabo Verde, Elfenbeinküste, Gabun, Ghana, Guinea, Jamaika, Kaimaninseln, Katar, Mauritius, Niger, Republik Kongo, Ruanda, Sambia, Simbabwe, Tansania, Tschad, Uganda.</p>
-        <p>In diesen Ländern verdeckt Cocorico die Nachrichten, aber die Eltern werden nicht aus der Ferne benachrichtigt, auch wenn das Kind oder der Teenager auf „Ich brauche Hilfe“ tippt. Art, App und Uhrzeit lesen Sie auf dem geschützten Handy, mit dem Code.</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">Drei Stufen, Sie entscheiden</h2>
-    <p>Die Stufe bestimmt, was der Schild aufhält. Sie können sie jederzeit ändern.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="Schutzstufe">
-        <button type="button" aria-pressed="false"><b>1</b><strong>Nur schwere Beleidigungen</strong><span>Rassismus, Homophobie, Sexismus, Drohungen</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>Beleidigungen</strong><span>+ Beleidigungen und Spott über das Aussehen (empfohlen)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>Alles Vulgäre</strong><span>+ Kraftausdrücke</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Drohungen</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Rassismus</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Beleidigungen</span><div class="envoi"><span class="clair">Du bist so dumm</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Spott über das Aussehen</span><div class="envoi"><span class="clair">Du bist so hässlich</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">Kraftausdrücke</span><div class="envoi"><span class="clair">Scheiße, Bus verpasst</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">Normale Nachricht</span><div class="envoi"><span class="clair">Sehen wir uns Samstag?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Nachricht<br>verdeckt</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="Stufe {n}: {m} von {t} Nachrichten verdeckt.">Stufe 2: 4 von 6 Nachrichten verdeckt.</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="Eine verletzende Nachricht kommt an? Der Hahn von Cocorico hebt seinen Schild, bevor Ihr Kind oder Teenager sie liest."></video>

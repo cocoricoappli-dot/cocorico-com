@@ -94,33 +94,27 @@
   </header>
 
   <main>
-    <h2>What Cocorico does</h2>
-    <div class="cartes">
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/bouclier.webp" alt="" width="144" height="144">Hides hurtful messages</h3>
-        <p>Insults, threats, encouragement to suicide, racist, sexist or homophobic remarks, body shaming, requests for intimate photos: they are covered before they are read.</p>
+    <h2 id="niveaux">Three levels, you choose</h2>
+    <p>The level decides what the shield stops. You can change it whenever you like.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="Protection level">
+        <button type="button" aria-pressed="false"><b>1</b><strong>Serious insults only</strong><span>racism, homophobia, sexism, threats</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>Insults</strong><span>+ insults and body shaming (recommended)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>Anything rude</strong><span>+ swear words</span></button>
       </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/ecrire.webp" alt="" width="144" height="144">In the apps teens use</h3>
-        <p>SMS, WhatsApp, Instagram, TikTok, Snapchat, Discord, Messenger, YouTube, Telegram… and notification previews.</p>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Threats</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Racism</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Insults</span><div class="envoi"><span class="clair">You're so dumb</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Body shaming</span><div class="envoi"><span class="clair">You're so ugly</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">Swear words</span><div class="envoi"><span class="clair">Shit, I missed the bus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">Normal message</span><div class="envoi"><span class="clair">See you Saturday?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
       </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/mots.webp" alt="" width="144" height="144">Understands their language</h3>
-        <p>Spelling mistakes, abbreviations, slang, emojis used as insults, disguised words. Several countries have their own slang list.</p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Parents are alerted</h3>
-        <p>An immediate alert for serious messages, an evening summary for the rest. Alerts are discreet: the details are read on the protected phone, with your code. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Not available in some countries yet.</a></p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Hard to get around</h3>
-        <p>Parent code, protected phone settings, blocked uninstall, and an alert if the protection is turned off.</p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/confid.webp" alt="" width="144" height="144">Respects privacy</h3>
-        <p>Messages are compared on the phone. Their text is never saved or sent. No ads, no trackers, no artificial intelligence.</p>
-      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="Level {n}: {m} of {t} messages hidden.">Level 2: 4 of 6 messages hidden.</p>
     </div>
+    <script src="../niveaux.js?v=2612101"></script>
 
     <div class="faq" id="prix" style="margin-top:18px">
       <details>
@@ -188,27 +182,33 @@
       </details>
     </div>
 
-    <h2 id="niveaux">Three levels, you choose</h2>
-    <p>The level decides what the shield stops. You can change it whenever you like.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="Protection level">
-        <button type="button" aria-pressed="false"><b>1</b><strong>Serious insults only</strong><span>racism, homophobia, sexism, threats</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>Insults</strong><span>+ insults and body shaming (recommended)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>Anything rude</strong><span>+ swear words</span></button>
+    <h2>What Cocorico does</h2>
+    <div class="cartes">
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/bouclier.webp" alt="" width="144" height="144">Hides hurtful messages</h3>
+        <p>Insults, threats, encouragement to suicide, racist, sexist or homophobic remarks, body shaming, requests for intimate photos: they are covered before they are read.</p>
       </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Threats</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Racism</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Insults</span><div class="envoi"><span class="clair">You're so dumb</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Body shaming</span><div class="envoi"><span class="clair">You're so ugly</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">Swear words</span><div class="envoi"><span class="clair">Shit, I missed the bus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">Normal message</span><div class="envoi"><span class="clair">See you Saturday?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Message<br>hidden</span></div></div></div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/ecrire.webp" alt="" width="144" height="144">In the apps teens use</h3>
+        <p>SMS, WhatsApp, Instagram, TikTok, Snapchat, Discord, Messenger, YouTube, Telegram… and notification previews.</p>
       </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="Level {n}: {m} of {t} messages hidden.">Level 2: 4 of 6 messages hidden.</p>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/mots.webp" alt="" width="144" height="144">Understands their language</h3>
+        <p>Spelling mistakes, abbreviations, slang, emojis used as insults, disguised words. Several countries have their own slang list.</p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">Parents are alerted</h3>
+        <p>An immediate alert for serious messages, an evening summary for the rest. Alerts are discreet: the details are read on the protected phone, with your code. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Not available in some countries yet.</a></p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">Hard to get around</h3>
+        <p>Parent code, protected phone settings, blocked uninstall, and an alert if the protection is turned off.</p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/confid.webp" alt="" width="144" height="144">Respects privacy</h3>
+        <p>Messages are compared on the phone. Their text is never saved or sent. No ads, no trackers, no artificial intelligence.</p>
+      </div>
     </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="A hurtful message arrives? Cocorico's rooster raises his shield before your child or teen reads it."></video>

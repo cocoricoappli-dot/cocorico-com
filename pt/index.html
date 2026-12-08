@@ -94,6 +94,50 @@
   </header>
 
   <main>
+    <h2 id="niveaux">Três níveis, você escolhe</h2>
+    <p>O nível decide o que o escudo bloqueia. Você pode mudá-lo quando quiser.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="Nível de proteção">
+        <button type="button" aria-pressed="false"><b>1</b><strong>Só insultos graves</strong><span>racismo, homofobia, sexismo, ameaças</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>Insultos</strong><span>+ insultos e gozações com a aparência (recomendado)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>Tudo o que é grosseiro</strong><span>+ palavrões</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Ameaças</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Racismo</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Insultos</span><div class="envoi"><span class="clair">Você é idiota</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Gozação com a aparência</span><div class="envoi"><span class="clair">Você é horroroso</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">Palavrões</span><div class="envoi"><span class="clair">Merda, perdi o ônibus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">Mensagem normal</span><div class="envoi"><span class="clair">Até sábado?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="Nível {n}: {m} de {t} mensagens ocultas.">Nível 2: 4 de 6 mensagens ocultas.</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" id="prix" style="margin-top:18px">
+      <details>
+        <summary>Preço em cada país</summary>
+        <table class="prix">
+          <thead><tr><th scope="col">País</th><th scope="col">Por mês</th><th scope="col">Por ano</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cabo Verde<small style="display:block;font-weight:normal"><a href="#sans-alertes" title="Nesses países, o Cocorico oculta as mensagens, mas os pais não são avisados à distância, mesmo que a criança ou o adolescente toque em “Preciso de ajuda”. O tipo, o app e a hora são lidos no telefone protegido, com o código." onclick="document.getElementById('sans-alertes').open = true">sem alertas</a></small></th><td><bdi>US$ 1,59</bdi></td><td><bdi>US$ 15,99</bdi></td></tr>
+            <tr><th scope="row">Guiné-Bissau</th><td><bdi>€ 0,99</bdi></td><td><bdi>€ 9,99</bdi></td></tr>
+            <tr><th scope="row">Moçambique</th><td><bdi>US$ 1,09</bdi></td><td><bdi>US$ 10,99</bdi></td></tr>
+            <tr><th scope="row">Portugal</th><td><bdi>€ 3,69</bdi></td><td><bdi>€ 36,99</bdi></td></tr>
+          </tbody>
+        </table>
+        <p>Em alguns países, podem ser acrescentados impostos locais. O Google Play mostra o preço exato antes da compra.</p>
+        <p><a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Países sem alertas pela internet por enquanto</a></p>
+      </details>
+      <details id="sans-alertes">
+        <summary>Países sem alertas pela internet por enquanto</summary>
+        <p>Bahrein, Burkina Faso, Cabo Verde, Catar, Chade, Costa do Marfim, Gabão, Gana, Guiné, Ilhas Cayman, Jamaica, Maurício, Níger, República do Congo, Ruanda, Tanzânia, Uganda, Zâmbia, Zimbábue.</p>
+        <p>Nesses países, o Cocorico oculta as mensagens, mas os pais não são avisados à distância, mesmo que a criança ou o adolescente toque em “Preciso de ajuda”. O tipo, o app e a hora são lidos no telefone protegido, com o código.</p>
+      </details>
+    </div>
+
     <h2>O que o Cocorico faz</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,50 +165,6 @@
         <p>As mensagens são comparadas no telefone. O texto delas nunca é gravado nem enviado. Sem publicidade, sem rastreadores, sem inteligência artificial.</p>
       </div>
     </div>
-
-    <div class="faq" id="prix" style="margin-top:18px">
-      <details>
-        <summary>Preço em cada país</summary>
-        <table class="prix">
-          <thead><tr><th scope="col">País</th><th scope="col">Por mês</th><th scope="col">Por ano</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Cabo Verde<small style="display:block;font-weight:normal"><a href="#sans-alertes" title="Nesses países, o Cocorico oculta as mensagens, mas os pais não são avisados à distância, mesmo que a criança ou o adolescente toque em “Preciso de ajuda”. O tipo, o app e a hora são lidos no telefone protegido, com o código." onclick="document.getElementById('sans-alertes').open = true">sem alertas</a></small></th><td><bdi>US$ 1,59</bdi></td><td><bdi>US$ 15,99</bdi></td></tr>
-            <tr><th scope="row">Guiné-Bissau</th><td><bdi>€ 0,99</bdi></td><td><bdi>€ 9,99</bdi></td></tr>
-            <tr><th scope="row">Moçambique</th><td><bdi>US$ 1,09</bdi></td><td><bdi>US$ 10,99</bdi></td></tr>
-            <tr><th scope="row">Portugal</th><td><bdi>€ 3,69</bdi></td><td><bdi>€ 36,99</bdi></td></tr>
-          </tbody>
-        </table>
-        <p>Em alguns países, podem ser acrescentados impostos locais. O Google Play mostra o preço exato antes da compra.</p>
-        <p><a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">Países sem alertas pela internet por enquanto</a></p>
-      </details>
-      <details id="sans-alertes">
-        <summary>Países sem alertas pela internet por enquanto</summary>
-        <p>Bahrein, Burkina Faso, Cabo Verde, Catar, Chade, Costa do Marfim, Gabão, Gana, Guiné, Ilhas Cayman, Jamaica, Maurício, Níger, República do Congo, Ruanda, Tanzânia, Uganda, Zâmbia, Zimbábue.</p>
-        <p>Nesses países, o Cocorico oculta as mensagens, mas os pais não são avisados à distância, mesmo que a criança ou o adolescente toque em “Preciso de ajuda”. O tipo, o app e a hora são lidos no telefone protegido, com o código.</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">Três níveis, você escolhe</h2>
-    <p>O nível decide o que o escudo bloqueia. Você pode mudá-lo quando quiser.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="Nível de proteção">
-        <button type="button" aria-pressed="false"><b>1</b><strong>Só insultos graves</strong><span>racismo, homofobia, sexismo, ameaças</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>Insultos</strong><span>+ insultos e gozações com a aparência (recomendado)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>Tudo o que é grosseiro</strong><span>+ palavrões</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Ameaças</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Racismo</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Insultos</span><div class="envoi"><span class="clair">Você é idiota</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Gozação com a aparência</span><div class="envoi"><span class="clair">Você é horroroso</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">Palavrões</span><div class="envoi"><span class="clair">Merda, perdi o ônibus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">Mensagem normal</span><div class="envoi"><span class="clair">Até sábado?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Mensagem<br>oculta</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="Nível {n}: {m} de {t} mensagens ocultas.">Nível 2: 4 de 6 mensagens ocultas.</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="Chegou uma mensagem ofensiva? O galo do Cocorico levanta o escudo antes que a criança ou o adolescente leia."></video>

@@ -94,6 +94,49 @@
   </header>
 
   <main>
+    <h2 id="niveaux">Tre livelli, scegli tu</h2>
+    <p>Il livello decide che cosa ferma lo scudo. Puoi cambiarlo quando vuoi.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="Livello di protezione">
+        <button type="button" aria-pressed="false"><b>1</b><strong>Solo insulti gravi</strong><span>razzismo, omofobia, sessismo, minacce</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>Insulti</strong><span>+ insulti e prese in giro sull'aspetto fisico (consigliato)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>Tutto ciò che è volgare</strong><span>+ parolacce</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Minacce</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">Razzismo</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Insulti</span><div class="envoi"><span class="clair">Sei un idiota</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">Prese in giro sull'aspetto fisico</span><div class="envoi"><span class="clair">Sei proprio brutto</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">Parolacce</span><div class="envoi"><span class="clair">Merda, ho perso il bus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">Messaggio normale</span><div class="envoi"><span class="clair">Ci vediamo sabato?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="Livello {n}: {m} messaggi nascosti su {t}.">Livello 2: 4 messaggi nascosti su 6.</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" id="prix" style="margin-top:18px">
+      <details>
+        <summary>Prezzo in ogni Paese</summary>
+        <table class="prix">
+          <thead><tr><th scope="col">Paese</th><th scope="col">Al mese</th><th scope="col">All'anno</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Città del Vaticano</th><td><bdi>2,99 €</bdi></td><td><bdi>29,99 €</bdi></td></tr>
+            <tr><th scope="row">Italia</th><td><bdi>3,69 €</bdi></td><td><bdi>36,99 €</bdi></td></tr>
+            <tr><th scope="row">San Marino</th><td><bdi>2,99 €</bdi></td><td><bdi>29,99 €</bdi></td></tr>
+            <tr><th scope="row">Svizzera</th><td><bdi>2,80 CHF</bdi></td><td><bdi>28 CHF</bdi></td></tr>
+          </tbody>
+        </table>
+        <p>Google Play mostra il prezzo esatto prima dell'acquisto.</p>
+      </details>
+      <details id="sans-alertes">
+        <summary>Paesi per ora senza avvisi via Internet</summary>
+        <p>Bahrein, Burkina Faso, Capo Verde, Ciad, Costa d'Avorio, Gabon, Ghana, Giamaica, Guinea, Isole Cayman, Mauritius, Niger, Qatar, Repubblica del Congo, Ruanda, Tanzania, Uganda, Zambia, Zimbabwe.</p>
+        <p>In questi Paesi Cocorico nasconde i messaggi, ma i genitori non vengono avvisati a distanza, anche se il bambino o ragazzo tocca «Ho bisogno di aiuto». Il tipo, l'app e l'ora si leggono sul telefono protetto, con il codice.</p>
+      </details>
+    </div>
+
     <h2>Cosa fa Cocorico</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,49 +164,6 @@
         <p>I messaggi vengono confrontati sul telefono. Il loro testo non viene mai salvato né inviato. Niente pubblicità, niente tracciamento, niente intelligenza artificiale.</p>
       </div>
     </div>
-
-    <div class="faq" id="prix" style="margin-top:18px">
-      <details>
-        <summary>Prezzo in ogni Paese</summary>
-        <table class="prix">
-          <thead><tr><th scope="col">Paese</th><th scope="col">Al mese</th><th scope="col">All'anno</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Città del Vaticano</th><td><bdi>2,99 €</bdi></td><td><bdi>29,99 €</bdi></td></tr>
-            <tr><th scope="row">Italia</th><td><bdi>3,69 €</bdi></td><td><bdi>36,99 €</bdi></td></tr>
-            <tr><th scope="row">San Marino</th><td><bdi>2,99 €</bdi></td><td><bdi>29,99 €</bdi></td></tr>
-            <tr><th scope="row">Svizzera</th><td><bdi>2,80 CHF</bdi></td><td><bdi>28 CHF</bdi></td></tr>
-          </tbody>
-        </table>
-        <p>Google Play mostra il prezzo esatto prima dell'acquisto.</p>
-      </details>
-      <details id="sans-alertes">
-        <summary>Paesi per ora senza avvisi via Internet</summary>
-        <p>Bahrein, Burkina Faso, Capo Verde, Ciad, Costa d'Avorio, Gabon, Ghana, Giamaica, Guinea, Isole Cayman, Mauritius, Niger, Qatar, Repubblica del Congo, Ruanda, Tanzania, Uganda, Zambia, Zimbabwe.</p>
-        <p>In questi Paesi Cocorico nasconde i messaggi, ma i genitori non vengono avvisati a distanza, anche se il bambino o ragazzo tocca «Ho bisogno di aiuto». Il tipo, l'app e l'ora si leggono sul telefono protetto, con il codice.</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">Tre livelli, scegli tu</h2>
-    <p>Il livello decide che cosa ferma lo scudo. Puoi cambiarlo quando vuoi.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="Livello di protezione">
-        <button type="button" aria-pressed="false"><b>1</b><strong>Solo insulti gravi</strong><span>razzismo, omofobia, sessismo, minacce</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>Insulti</strong><span>+ insulti e prese in giro sull'aspetto fisico (consigliato)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>Tutto ciò che è volgare</strong><span>+ parolacce</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Minacce</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">Razzismo</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Insulti</span><div class="envoi"><span class="clair">Sei un idiota</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">Prese in giro sull'aspetto fisico</span><div class="envoi"><span class="clair">Sei proprio brutto</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">Parolacce</span><div class="envoi"><span class="clair">Merda, ho perso il bus</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">Messaggio normale</span><div class="envoi"><span class="clair">Ci vediamo sabato?</span><div class="masque"><img src="../medaillon.png" alt=""><span>Messaggio<br>nascosto</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="Livello {n}: {m} messaggi nascosti su {t}.">Livello 2: 4 messaggi nascosti su 6.</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="Arriva un messaggio offensivo? Il gallo di Cocorico alza il suo scudo prima che il tuo bambino o ragazzo lo legga."></video>

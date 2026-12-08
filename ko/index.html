@@ -94,6 +94,36 @@
   </header>
 
   <main>
+    <h2 id="niveaux">세 가지 단계, 직접 선택하세요</h2>
+    <p>단계에 따라 방패가 막는 메시지가 달라집니다. 언제든지 바꿀 수 있습니다.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="보호 단계">
+        <button type="button" aria-pressed="false"><b>1</b><strong>심한 욕설만</strong><span>인종차별, 동성애 혐오, 성차별, 협박</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>욕설</strong><span>+ 욕설과 외모 조롱 (권장)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>모든 거친 말</strong><span>+ 비속어</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">협박</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">인종차별</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">욕설</span><div class="envoi"><span class="clair">너 진짜 멍청해</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">외모 조롱</span><div class="envoi"><span class="clair">너 진짜 못생겼어</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">비속어</span><div class="envoi"><span class="clair">젠장, 버스 놓쳤어</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">일반 메시지</span><div class="envoi"><span class="clair">토요일에 볼래?</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="{n}단계: 메시지 {t}개 중 {m}개 숨김.">2단계: 메시지 6개 중 4개 숨김.</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" style="margin-top:18px">
+      <details id="sans-alertes">
+        <summary>현재 인터넷 알림을 사용할 수 없는 국가</summary>
+        <p>가나, 가봉, 기니, 니제르, 르완다, 모리셔스, 바레인, 부르키나파소, 우간다, 자메이카, 잠비아, 짐바브웨, 차드, 카보베르데, 카타르, 케이맨 제도, 코트디부아르, 콩고공화국, 탄자니아.</p>
+        <p>이 국가에서는 Cocorico가 메시지를 숨기지만, 어린이나 청소년이 &quot;도움이 필요해요&quot;를 눌러도 부모에게 원격으로 알리지 않습니다. 유형, 앱, 시각은 보호 중인 휴대전화에서 코드로 확인합니다.</p>
+      </details>
+    </div>
+
     <h2>Cocorico가 하는 일</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,36 +151,6 @@
         <p>메시지는 휴대전화 안에서 비교합니다. 메시지 내용은 절대 저장되거나 전송되지 않습니다. 광고도, 추적기도, 인공지능도 없습니다.</p>
       </div>
     </div>
-
-    <div class="faq" style="margin-top:18px">
-      <details id="sans-alertes">
-        <summary>현재 인터넷 알림을 사용할 수 없는 국가</summary>
-        <p>가나, 가봉, 기니, 니제르, 르완다, 모리셔스, 바레인, 부르키나파소, 우간다, 자메이카, 잠비아, 짐바브웨, 차드, 카보베르데, 카타르, 케이맨 제도, 코트디부아르, 콩고공화국, 탄자니아.</p>
-        <p>이 국가에서는 Cocorico가 메시지를 숨기지만, 어린이나 청소년이 &quot;도움이 필요해요&quot;를 눌러도 부모에게 원격으로 알리지 않습니다. 유형, 앱, 시각은 보호 중인 휴대전화에서 코드로 확인합니다.</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">세 가지 단계, 직접 선택하세요</h2>
-    <p>단계에 따라 방패가 막는 메시지가 달라집니다. 언제든지 바꿀 수 있습니다.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="보호 단계">
-        <button type="button" aria-pressed="false"><b>1</b><strong>심한 욕설만</strong><span>인종차별, 동성애 혐오, 성차별, 협박</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>욕설</strong><span>+ 욕설과 외모 조롱 (권장)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>모든 거친 말</strong><span>+ 비속어</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">협박</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">인종차별</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">욕설</span><div class="envoi"><span class="clair">너 진짜 멍청해</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">외모 조롱</span><div class="envoi"><span class="clair">너 진짜 못생겼어</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">비속어</span><div class="envoi"><span class="clair">젠장, 버스 놓쳤어</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">일반 메시지</span><div class="envoi"><span class="clair">토요일에 볼래?</span><div class="masque"><img src="../medaillon.png" alt=""><span>메시지<br>숨김</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="{n}단계: 메시지 {t}개 중 {m}개 숨김.">2단계: 메시지 6개 중 4개 숨김.</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="상처 주는 메시지가 오면? 아이가 읽기 전에 Cocorico의 수탉이 방패를 듭니다."></video>

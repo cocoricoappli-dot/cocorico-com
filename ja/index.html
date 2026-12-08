@@ -94,6 +94,36 @@
   </header>
 
   <main>
+    <h2 id="niveaux">3つのレベルから選べます</h2>
+    <p>盾が何を止めるかは、レベルで決まります。いつでも変更できます。</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="保護レベル">
+        <button type="button" aria-pressed="false"><b>1</b><strong>重大な侮辱のみ</strong><span>人種差別、同性愛嫌悪、性差別、脅し</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>侮辱</strong><span>＋侮辱と見⁠た⁠目へのからかい（おすすめ）</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>下品なものすべて</strong><span>＋下品な言葉</span></button>
+      </div>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">脅し</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">人種差別</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">侮辱</span><div class="envoi"><span class="clair">お前バカだな</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">見た目へのからかい</span><div class="envoi"><span class="clair">お前ブサイクだな</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">下品な言葉</span><div class="envoi"><span class="clair">クソ、バスに遅れた</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">ふつうのメッセージ</span><div class="envoi"><span class="clair">土曜日に会える？</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
+      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="レベル{n}：{t}件中{m}件を非表示。">レベル2：6件中4件を非表示。</p>
+    </div>
+    <script src="../niveaux.js?v=2612101"></script>
+
+    <div class="faq" style="margin-top:18px">
+      <details id="sans-alertes">
+        <summary>現在インターネット通知を使えない国</summary>
+        <p>ウガンダ、ガーナ、カーボベルデ、カタール、ガボン、ギニア、ケイマン諸島、コートジボワール、コンゴ共和国、ザンビア、ジャマイカ、ジンバブエ、タンザニア、チャド、ニジェール、バーレーン、ブルキナファソ、モーリシャス、ルワンダ。</p>
+        <p>これらの国では、Cocoricoはメッセージを隠しますが、子どもや10代の若者が「助けてほしい」を押しても、離れた場所にいる保護者には通知されません。種類、アプリ、時刻は、守られているスマホでコードを使って確認します。</p>
+      </details>
+    </div>
+
     <h2>Cocoricoができること</h2>
     <div class="cartes">
       <div class="carte">
@@ -121,36 +151,6 @@
         <p>メッセージはスマホの中で照らし合わせます。内容の保存も送信もしません。広告も、追跡ツールも、人工知能もありません。</p>
       </div>
     </div>
-
-    <div class="faq" style="margin-top:18px">
-      <details id="sans-alertes">
-        <summary>現在インターネット通知を使えない国</summary>
-        <p>ウガンダ、ガーナ、カーボベルデ、カタール、ガボン、ギニア、ケイマン諸島、コートジボワール、コンゴ共和国、ザンビア、ジャマイカ、ジンバブエ、タンザニア、チャド、ニジェール、バーレーン、ブルキナファソ、モーリシャス、ルワンダ。</p>
-        <p>これらの国では、Cocoricoはメッセージを隠しますが、子どもや10代の若者が「助けてほしい」を押しても、離れた場所にいる保護者には通知されません。種類、アプリ、時刻は、守られているスマホでコードを使って確認します。</p>
-      </details>
-    </div>
-
-    <h2 id="niveaux">3つのレベルから選べます</h2>
-    <p>盾が何を止めるかは、レベルで決まります。いつでも変更できます。</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="保護レベル">
-        <button type="button" aria-pressed="false"><b>1</b><strong>重大な侮辱のみ</strong><span>人種差別、同性愛嫌悪、性差別、脅し</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>侮辱</strong><span>＋侮辱と見⁠た⁠目へのからかい（おすすめ）</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>下品なものすべて</strong><span>＋下品な言葉</span></button>
-      </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">脅し</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">人種差別</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">侮辱</span><div class="envoi"><span class="clair">お前バカだな</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">見た目へのからかい</span><div class="envoi"><span class="clair">お前ブサイクだな</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">下品な言葉</span><div class="envoi"><span class="clair">クソ、バスに遅れた</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">ふつうのメッセージ</span><div class="envoi"><span class="clair">土曜日に会える？</span><div class="masque"><img src="../medaillon.png" alt=""><span>メッセージ<br>非表示</span></div></div></div>
-      </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="レベル{n}：{t}件中{m}件を非表示。">レベル2：6件中4件を非表示。</p>
-    </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="傷つくメッセージが届いたら？ お子さまが読む前に、Cocoricoのおんどりが盾を構えます。"></video>

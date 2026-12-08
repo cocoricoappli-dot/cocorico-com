@@ -94,33 +94,27 @@
   </header>
 
   <main>
-    <h2>ماذا يفعل Cocorico</h2>
-    <div class="cartes">
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/bouclier.webp" alt="" width="144" height="144">يخفي الرسائل الجارحة</h3>
-        <p>الإهانات، والتهديدات، والتحريض على الانتحار، والكلام العنصري أو المهين للمرأة أو المعادي للمثليين، والسخرية من الشكل، وطلب الصور الحميمة: تُغطّى قبل أن تُقرأ.</p>
+    <h2 id="niveaux">ثلاثة مستويات، والاختيار لك</h2>
+    <p>المستوى يحدد ما يوقفه الدرع. يمكنك تغييره متى شئت.</p>
+    <div class="niveaux">
+      <div class="choix-niveau" role="group" aria-label="مستوى الحماية">
+        <button type="button" aria-pressed="false"><b>1</b><strong>الإهانات الخطيرة فقط</strong><span>العنصرية، رهاب المثلية، التمييز ضد المرأة، التهديدات</span></button>
+        <button type="button" aria-pressed="true"><b>2</b><strong>الإهانات</strong><span>+ الإهانات والسخرية من الشكل (موصى به)</span></button>
+        <button type="button" aria-pressed="false"><b>3</b><strong>كل ما هو بذيء</strong><span>+ الألفاظ البذيئة</span></button>
       </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/ecrire.webp" alt="" width="144" height="144">في تطبيقات المراهقين</h3>
-        <p>SMS وWhatsApp وInstagram وTikTok وSnapchat وDiscord وMessenger وYouTube وTelegram… ومعاينات الإشعارات.</p>
+      <div class="passage" aria-hidden="true">
+        <div class="fond-tel"></div>
+        <div class="ecu"><img src="../bouclier.png" alt=""></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">التهديدات</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+        <div class="rang bloque" data-niveau="1"><span class="type">العنصرية</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">الإهانات</span><div class="envoi"><span class="clair">أنت غبي</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+        <div class="rang bloque" data-niveau="2"><span class="type">السخرية من الشكل</span><div class="envoi"><span class="clair">أنت قبيح</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+        <div class="rang" data-niveau="3"><span class="type">الألفاظ البذيئة</span><div class="envoi"><span class="clair">تبا، فاتني الباص</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+        <div class="rang" data-niveau="9"><span class="type">رسالة عادية</span><div class="envoi"><span class="clair">نلتقي يوم السبت؟</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
       </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/mots.webp" alt="" width="144" height="144">يفهم لغتهم</h3>
-        <p>الأخطاء الإملائية، والاختصارات، واللهجات، والعربية المكتوبة بالحروف اللاتينية، والرموز التعبيرية المستخدمة كإهانات، والكلمات المموّهة. لكل منطقة قائمتها الخاصة.</p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">الوالدان على علم</h3>
-        <p>تنبيه فوري للرسائل الخطيرة، وملخص مسائي للباقي. التنبيهات متكتّمة: تُقرأ التفاصيل على الهاتف المحمي برمزك. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">غير متاح بعد في بعض البلدان.</a></p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">يصعب التحايل عليه</h3>
-        <p>رمز للوالدين، وإعدادات الهاتف محمية، وإلغاء التثبيت ممنوع، وتنبيه إذا أُوقفت الحماية.</p>
-      </div>
-      <div class="carte">
-        <h3><img class="picto" src="../pictos/confid.webp" alt="" width="144" height="144">يحترم الخصوصية</h3>
-        <p>تُقارَن الرسائل على الهاتف. لا يُحفظ نصها أبدًا ولا يُرسل. لا إعلانات، ولا أدوات تتبّع، ولا ذكاء اصطناعي.</p>
-      </div>
+      <p class="compte-niveau" aria-live="polite" data-modele="المستوى {n}: الرسائل المخفية {m} من {t}.">المستوى 2: الرسائل المخفية 4 من 6.</p>
     </div>
+    <script src="../niveaux.js?v=2612101"></script>
 
     <div class="faq" id="prix" style="margin-top:18px">
       <details>
@@ -155,27 +149,33 @@
       </details>
     </div>
 
-    <h2 id="niveaux">ثلاثة مستويات، والاختيار لك</h2>
-    <p>المستوى يحدد ما يوقفه الدرع. يمكنك تغييره متى شئت.</p>
-    <div class="niveaux">
-      <div class="choix-niveau" role="group" aria-label="مستوى الحماية">
-        <button type="button" aria-pressed="false"><b>1</b><strong>الإهانات الخطيرة فقط</strong><span>العنصرية، رهاب المثلية، التمييز ضد المرأة، التهديدات</span></button>
-        <button type="button" aria-pressed="true"><b>2</b><strong>الإهانات</strong><span>+ الإهانات والسخرية من الشكل (موصى به)</span></button>
-        <button type="button" aria-pressed="false"><b>3</b><strong>كل ما هو بذيء</strong><span>+ الألفاظ البذيئة</span></button>
+    <h2>ماذا يفعل Cocorico</h2>
+    <div class="cartes">
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/bouclier.webp" alt="" width="144" height="144">يخفي الرسائل الجارحة</h3>
+        <p>الإهانات، والتهديدات، والتحريض على الانتحار، والكلام العنصري أو المهين للمرأة أو المعادي للمثليين، والسخرية من الشكل، وطلب الصور الحميمة: تُغطّى قبل أن تُقرأ.</p>
       </div>
-      <div class="passage" aria-hidden="true">
-        <div class="fond-tel"></div>
-        <div class="ecu"><img src="../bouclier.png" alt=""></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">التهديدات</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
-        <div class="rang bloque" data-niveau="1"><span class="type">العنصرية</span><div class="envoi"><span class="clair flou"><i></i><i></i></span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">الإهانات</span><div class="envoi"><span class="clair">أنت غبي</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
-        <div class="rang bloque" data-niveau="2"><span class="type">السخرية من الشكل</span><div class="envoi"><span class="clair">أنت قبيح</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
-        <div class="rang" data-niveau="3"><span class="type">الألفاظ البذيئة</span><div class="envoi"><span class="clair">تبا، فاتني الباص</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
-        <div class="rang" data-niveau="9"><span class="type">رسالة عادية</span><div class="envoi"><span class="clair">نلتقي يوم السبت؟</span><div class="masque"><img src="../medaillon.png" alt=""><span>رسالة<br>مخفية</span></div></div></div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/ecrire.webp" alt="" width="144" height="144">في تطبيقات المراهقين</h3>
+        <p>SMS وWhatsApp وInstagram وTikTok وSnapchat وDiscord وMessenger وYouTube وTelegram… ومعاينات الإشعارات.</p>
       </div>
-      <p class="compte-niveau" aria-live="polite" data-modele="المستوى {n}: الرسائل المخفية {m} من {t}.">المستوى 2: الرسائل المخفية 4 من 6.</p>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/mots.webp" alt="" width="144" height="144">يفهم لغتهم</h3>
+        <p>الأخطاء الإملائية، والاختصارات، واللهجات، والعربية المكتوبة بالحروف اللاتينية، والرموز التعبيرية المستخدمة كإهانات، والكلمات المموّهة. لكل منطقة قائمتها الخاصة.</p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/cloche.webp" alt="" width="144" height="144">الوالدان على علم</h3>
+        <p>تنبيه فوري للرسائل الخطيرة، وملخص مسائي للباقي. التنبيهات متكتّمة: تُقرأ التفاصيل على الهاتف المحمي برمزك. <a href="#sans-alertes" onclick="document.getElementById('sans-alertes').open = true">غير متاح بعد في بعض البلدان.</a></p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/code.webp" alt="" width="144" height="144">يصعب التحايل عليه</h3>
+        <p>رمز للوالدين، وإعدادات الهاتف محمية، وإلغاء التثبيت ممنوع، وتنبيه إذا أُوقفت الحماية.</p>
+      </div>
+      <div class="carte">
+        <h3><img class="picto" src="../pictos/confid.webp" alt="" width="144" height="144">يحترم الخصوصية</h3>
+        <p>تُقارَن الرسائل على الهاتف. لا يُحفظ نصها أبدًا ولا يُرسل. لا إعلانات، ولا أدوات تتبّع، ولا ذكاء اصطناعي.</p>
+      </div>
     </div>
-    <script src="../niveaux.js?v=2612101"></script>
 
     <figure class="scene-video">
       <video src="../scene_garcon.mp4?v=2612045" poster="../scene_garcon.jpg?v=2612045" autoplay muted loop playsinline preload="auto" aria-label="وصلت رسالة جارحة؟ يرفع ديك Cocorico درعه قبل أن يقرأها طفلك أو ابنك المراهق."></video>
