@@ -19,39 +19,76 @@
   <link rel="alternate" hreflang="ko" href="https://applicocorico.com/ko/">
   <link rel="alternate" hreflang="x-default" href="https://applicocorico.com/">
   <link rel="icon" type="image/png" href="../icone.png?v=2612035">
-  <link rel="stylesheet" href="../style.css?v=2612083">
+  <link rel="stylesheet" href="../style.css?v=2612084">
 </head>
 <body class="une-page">
-  <header id="haut">
-    <nav class="langues" aria-label="Выберите язык">
-      <a href="https://applicocorico.fr/" lang="fr" hreflang="fr" title="Français"><img src="../drapeaux/fr.svg?v=2612083" alt="Français" width="36" height="24"></a>
-      <a href="../en/" lang="en" hreflang="en" title="English"><img src="../drapeaux/gb.svg?v=2612083" alt="English" width="36" height="24"></a>
-      <a href="../es/" lang="es" hreflang="es" title="Español"><img src="../drapeaux/es.svg?v=2612083" alt="Español" width="36" height="24"></a>
-      <a href="../pt/" lang="pt" hreflang="pt" title="Português"><img src="../drapeaux/pt.svg?v=2612083" alt="Português" width="36" height="24"></a>
-      <a href="../de/" lang="de" hreflang="de" title="Deutsch"><img src="../drapeaux/de.svg?v=2612083" alt="Deutsch" width="36" height="24"></a>
-      <a href="../it/" lang="it" hreflang="it" title="Italiano"><img src="../drapeaux/it.svg?v=2612083" alt="Italiano" width="36" height="24"></a>
-      <a href="../ru/" lang="ru" hreflang="ru" title="Русский" aria-current="page"><img src="../drapeaux/ru.svg?v=2612083" alt="Русский" width="36" height="24"></a>
-      <a href="../ar/" lang="ar" hreflang="ar" title="العربية"><img src="../drapeaux/ligue-arabe.svg?v=2612083" alt="العربية" width="36" height="24"></a>
-      <a href="../he/" lang="he" hreflang="he" title="עברית"><img src="../drapeaux/il.svg?v=2612083" alt="עברית" width="36" height="24"></a>
-      <a href="../ja/" lang="ja" hreflang="ja" title="日本語"><img src="../drapeaux/jp.svg?v=2612083" alt="日本語" width="36" height="24"></a>
-      <a href="../ko/" lang="ko" hreflang="ko" title="한국어"><img src="../drapeaux/kr.svg?v=2612083" alt="한국어" width="36" height="24"></a>
+  <header id="haut" class="h-accueil">
+    <div class="ciel"><i></i></div>
+    <nav class="choix-langue" aria-label="Выберите язык">
+      <details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c5 5.2 5 13.2 0 18.4M12 2.8c-5 5.2-5 13.2 0 18.4"/></svg><img src="../drapeaux/ru.svg?v=2612084" alt="" width="30" height="20">Русский<svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg></summary>
+        <div class="liste-langues">
+          <a href="https://applicocorico.fr/" lang="fr" hreflang="fr"><img src="../drapeaux/fr.svg?v=2612084" alt="" width="30" height="20"><bdi>Français</bdi></a>
+          <a href="../en/" lang="en" hreflang="en"><img src="../drapeaux/gb.svg?v=2612084" alt="" width="30" height="20"><bdi>English</bdi></a>
+          <a href="../es/" lang="es" hreflang="es"><img src="../drapeaux/es.svg?v=2612084" alt="" width="30" height="20"><bdi>Español</bdi></a>
+          <a href="../pt/" lang="pt" hreflang="pt"><img src="../drapeaux/pt.svg?v=2612084" alt="" width="30" height="20"><bdi>Português</bdi></a>
+          <a href="../de/" lang="de" hreflang="de"><img src="../drapeaux/de.svg?v=2612084" alt="" width="30" height="20"><bdi>Deutsch</bdi></a>
+          <a href="../it/" lang="it" hreflang="it"><img src="../drapeaux/it.svg?v=2612084" alt="" width="30" height="20"><bdi>Italiano</bdi></a>
+          <a href="../ru/" lang="ru" hreflang="ru" aria-current="page"><img src="../drapeaux/ru.svg?v=2612084" alt="" width="30" height="20"><bdi>Русский</bdi></a>
+          <a href="../ar/" lang="ar" hreflang="ar"><img src="../drapeaux/ligue-arabe.svg?v=2612084" alt="" width="30" height="20"><bdi>العربية</bdi></a>
+          <a href="../he/" lang="he" hreflang="he"><img src="../drapeaux/il.svg?v=2612084" alt="" width="30" height="20"><bdi>עברית</bdi></a>
+          <a href="../ja/" lang="ja" hreflang="ja"><img src="../drapeaux/jp.svg?v=2612084" alt="" width="30" height="20"><bdi>日本語</bdi></a>
+          <a href="../ko/" lang="ko" hreflang="ko"><img src="../drapeaux/kr.svg?v=2612084" alt="" width="30" height="20"><bdi>한국어</bdi></a>
+        </div>
+      </details>
     </nav>
     <nav class="menu">
       <a href="#haut" aria-current="page">Главная</a><a href="#vous">И для взрослых</a><a href="#questions">Частые вопросы</a><a href="#contact">Контакты</a><a href="#confidentialite">Приватность</a>
     </nav>
-    <div class="entete">
-      <figure class="entete-video accueil">
-        <video src="../coq_accueil.webm?v=2612083" poster="../coq_accueil_affiche.webp?v=2612083" data-repli="../coq_accueil_tr.webp?v=2612083"
-          width="700" height="608" autoplay muted loop playsinline preload="auto" aria-label="Cocorico"></video>
+    <div class="accueil-grille">
+      <div class="titres">
+        <div class="tete">
+          <h1>COCORICO</h1>
+          <p class="slogan">Ненависть остаётся за дверью.</p>
+        </div>
+        <div class="suite">
+          <p>Приложение родительского контроля, которое скрывает обидные сообщения, полученные вашим ребёнком или подростком, прямо на его телефоне.</p>
+          <span class="bouton inactif">Скоро в Google Play</span>
+          <p class="petit-prix">Первый месяц бесплатно, затем подписка на месяц или на год (2 месяца в подарок) за каждый телефон или планшет Android. Например, в Казахстане: 1190 тенге в месяц или 11 990 тенге в год. <a href="#prix">Цена в каждой стране</a></p>
+        </div>
+      </div>
+      <figure class="duo">
+        <figcaption class="cache">Одна и та же переписка на двух телефонах. Без Cocorico ребёнок или подросток читает насмешку. С Cocorico это сообщение скрыто, а остальные видны.</figcaption>
+        <div class="colonne sans" aria-hidden="true">
+          <p class="etiquette">Без Cocorico</p>
+          <div class="mobile"><div class="vitre">
+            <div class="haut"><b>8Б</b>Наш класс</div>
+            <div class="discu">
+              <div class="msg"><small>Катя</small>Кто придёт в субботу?</div>
+              <div class="msg toi">Я! Жду не дождусь</div>
+              <div class="msg moqueur blesse"><small>Дима</small>Ты уродина, тебя никто не любит</div>
+              <div class="msg"><small>Катя</small>В субботу в 14:00, у Ани</div>
+            </div>
+          </div></div>
+        </div>
+        <div class="vers" aria-hidden="true"><svg viewBox="0 0 150 80"><path class="trace" pathLength="1" d="M10 62 C 40 14, 92 8, 132 42"/><path class="pointe" d="M134 12 L 135 45 L 103 47"/></svg></div>
+        <div class="colonne avec" aria-hidden="true">
+          <p class="etiquette">С Cocorico</p>
+          <div class="mobile"><div class="vitre">
+            <div class="haut"><b>8Б</b>Наш класс</div>
+            <div class="discu">
+              <div class="msg"><small>Катя</small>Кто придёт в субботу?</div>
+              <div class="msg toi">Я! Жду не дождусь</div>
+              <div class="msg blesse couvert"><img src="../medaillon.png" alt="" width="144" height="144"><span>Сообщение<br>скрыто</span></div>
+              <div class="msg"><small>Катя</small>В субботу в 14:00, у Ани</div>
+            </div>
+          </div></div>
+        </div>
+        <div class="garde"><video src="../coq_accueil.webm?v=2612083" poster="../coq_accueil_affiche.webp?v=2612083" data-repli="../coq_accueil_tr.webp?v=2612083"
+          width="700" height="608" autoplay muted loop playsinline preload="auto" aria-label="Cocorico"></video></div>
       </figure>
       <script src="../entete-video.js?v=2612050"></script>
-      <div class="titres">
-        <h1>COCORICO</h1>
-        <p class="slogan">Ненависть остаётся за дверью.</p>
-        <p>Приложение родительского контроля, которое скрывает обидные сообщения, полученные вашим ребёнком или подростком, прямо на его телефоне.</p>
-        <span class="bouton inactif">Скоро в Google Play</span>
-        <p class="petit-prix">Первый месяц бесплатно, затем подписка на месяц или на год (2 месяца в подарок) за каждый телефон или планшет Android. Например, в Казахстане: 1190 тенге в месяц или 11 990 тенге в год. <a href="#prix">Цена в каждой стране</a></p>
-      </div>
+      <script src="../accueil-scene.js?v=2612084"></script>
     </div>
   </header>
 
@@ -155,7 +192,7 @@
       </details>
       <details>
         <summary>Что именно скрывает Cocorico?</summary>
-        <p>Оскорбления, угрозы, подталкивание к самоубийству, расистские, сексистские и гомофобные высказывания, насмешки над внешностью, просьбы прислать интимные фото и, если вы захотите, грубые слова. Он распознаёт орфографические ошибки, сокращения, эмодзи вместо оскорблений («ты 🐷», 🖕) и маскировку (д3бил, д.у.р.а.к, буквы через пробел). Выберите уровень в разделе «Уровень защиты».</p>
+        <p>Оскорбления, угрозы, подталкивание к самоубийству, расистские, сексистские и гомофобные высказывания, насмешки над внешностью, просьбы прислать интимные фото и, если вы захотите, грубые слова. Он распознаёт орфографические ошибки, сокращения, эмодзи вместо оскорблений («ты 🐷», 🖕) и маскировку (д3бил, д.у.р.а.к, буквы через пробел). «Пришли своё фото» тоже скрывается, но учитывается только в вечерних итогах. Выберите уровень в разделе «Уровень защиты».</p>
       </details>
       <details>
         <summary>На каких языках Cocorico скрывает сообщения?</summary>
@@ -236,7 +273,7 @@
           <li>«Cocorico защитил вашего ребёнка или подростка» — сразу, когда скрыто серьёзное сообщение, а вечером — сколько сообщений скрыто за день (можно отключить). Эти оповещения никогда не называют приложение. Тип сообщения указывается, только если это просьба прислать фото.</li>
         </ul>
         <p>Оповещения никогда не содержат текста сообщений, отправителя, контактов, местоположения или фотографий.</p>
-        <p>Служба ntfy получает эти оповещения, чтобы передать их. Как и любая веб-страница, она видит IP-адрес телефона. При обычных настройках она хранит каждое оповещение около 12 часов и может доставлять его через службу Google (Firebase). Тот, кто знает имя канала, может прочитать эти оповещения: держите его в секрете. У ntfy своя политика конфиденциальности (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>).</p>
+        <p>Служба ntfy получает эти оповещения, чтобы передать их. Как и любая веб-страница, она видит IP-адрес телефона. При обычных настройках она хранит каждое оповещение около 12 часов и может доставлять его через службу Google (Firebase). Тот, кто знает имя канала, может прочитать эти оповещения: держите его в секрете. У ntfy своя политика конфиденциальности (<a href="https://ntfy.sh" rel="noopener" dir="ltr">ntfy.sh</a>). Приложение ntfy родителя также загружает картинку щита с нашего сайта, размещённого на GitHub: GitHub видит только его IP-адрес.</p>
         <p>В некоторых странах Cocorico пока не предлагает оповещения через интернет. Там оповещения не отправляются, и служба ntfy ничего не получает.</p>
         <p>Раз в день Cocorico также скачивает обновлённый список слов с GitHub (github.com). Ничего не отправляется: как и при открытии любой веб-страницы, GitHub видит только IP-адрес телефона. Каждый список подписан: Cocorico отклоняет список, который пришёл не от нас.</p>
         <p>Подписка: её оплатой и управлением занимается только Google Play. Cocorico лишь спрашивает у Google Play с телефона, есть ли действующая подписка. Мы не получаем ни ваших банковских данных, ни имени, ни адреса электронной почты: у нас нет сервера. У Google Play своя политика конфиденциальности (<a href="https://policies.google.com/privacy" rel="noopener" dir="ltr">policies.google.com/privacy</a>).</p>
