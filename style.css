@@ -432,3 +432,5 @@ html:lang(ja) :is(.ph, .titres p) { overflow-wrap: anywhere; } @media (max-width
 [dir="rtl"] body { direction: ltr; }
 [dir="rtl"] :is(p, h1, h2, h3, h4, h5, li, dt, dd, summary, label, td, th, caption, figcaption, blockquote, nav, .bulle, .slogan) { direction: rtl; }
 [dir="rtl"] :is(.faq, .groupe-faq, .encadre, .politique) { direction: rtl; }
+/* Accueil en hébreu et en arabe : la colonne du titre est centrée (titre, texte, bouton Google Play), le texte ne colle plus au téléphone. */
+[dir="rtl"] .accueil-grille .titres, [dir="rtl"] .accueil-grille .titres :is(h1, p) { text-align: center; }
