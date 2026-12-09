@@ -190,7 +190,7 @@
             <tr data-r="HK" data-e="20,75 HKD"><th scope="row">Hong Kong</th><td><bdi dir="ltr">24,90 HKD</bdi></td><td><bdi dir="ltr">249 HKD</bdi></td></tr>
             <tr data-r="IN" data-e="100 INR"><th scope="row">India</th><td><bdi dir="ltr">120 INR</bdi></td><td><bdi dir="ltr">1.200 INR</bdi></td></tr>
             <tr data-r="IQ" data-e="2 050 IQD"><th scope="row">Iraq</th><td><bdi dir="ltr">2.450 IQD</bdi></td><td><bdi dir="ltr">24.600 IQD</bdi></td></tr>
-            <tr data-r="IL" data-e="10,83 ₪"><th scope="row">Israele</th><td><bdi dir="ltr">10,90 ₪</bdi></td><td><bdi dir="ltr">129,90 ₪</bdi></td></tr>
+            <tr data-r="IL" data-e="10,83 ₪" data-peu><th scope="row">Israele</th><td><bdi dir="ltr">10,90 ₪</bdi></td><td><bdi dir="ltr">129,90 ₪</bdi></td></tr>
             <tr data-r="KZ" data-e="999 KZT"><th scope="row">Kazakistan</th><td><bdi dir="ltr">1.190 KZT</bdi></td><td><bdi dir="ltr">11.990 KZT</bdi></td></tr>
             <tr data-r="KG" data-e="0,92 USD"><th scope="row">Kirghizistan</th><td><bdi dir="ltr">1,09 USD</bdi></td><td><bdi dir="ltr">10,99 USD</bdi></td></tr>
             <tr data-r="KW" data-e="2,75 USD"><th scope="row">Kuwait</th><td><bdi dir="ltr">3,29 USD</bdi></td><td><bdi dir="ltr">32,99 USD</bdi></td></tr>
@@ -269,7 +269,7 @@
       var t = r.filter(function (x) { return x.dataset.r === s.value; })[0], b = t.cells[2].querySelector('bdi').cloneNode(); b.textContent = t.dataset.e;
       q('[data-m]').innerHTML = t.cells[1].innerHTML; q('[data-a]').innerHTML = t.cells[2].innerHTML; q('.formule [data-e]').replaceChildren(b);
       document.querySelectorAll('.montant').forEach(function (m) { m.classList.toggle('long', m.textContent.length > 8); });
-      var n = q('.pays-sans'); n.hidden = !('sans' in t.dataset); n.querySelector('bdi').textContent = nom(t);
+      var n = q('.pays-sans'); q('.cadeau').hidden = 'peu' in t.dataset; n.hidden = !('sans' in t.dataset); n.querySelector('bdi').textContent = nom(t);
     }
     var g = (/-([A-Z]{2})$/.exec(navigator.language || '') || [])[1]; s.value = q('tr[data-r="' + g + '"]') ? g : s.dataset.pays;
     s.addEventListener('change', montre); montre();

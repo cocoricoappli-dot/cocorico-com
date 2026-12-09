@@ -183,7 +183,7 @@
           <tbody>
             <tr data-r="BH" data-e="3,00 $" data-sans><th scope="row">Бахрейн<small style="display:block;font-weight:normal"><a href="#sans-alertes" title="В этих странах Cocorico скрывает сообщения, но родитель не получает предупреждений на расстоянии, даже если ребёнок или подросток нажмёт «Мне нужна помощь». Тип, приложение и время видны на защищённом телефоне, с кодом." onclick="document.getElementById('sans-alertes').open = true">без оповещений</a></small></th><td><bdi dir="ltr">3,59 $</bdi></td><td><bdi dir="ltr">35,99 $</bdi></td></tr>
             <tr data-r="HK" data-e="20,75 HK$"><th scope="row">Гонконг</th><td><bdi dir="ltr">24,90 HK$</bdi></td><td><bdi dir="ltr">249 HK$</bdi></td></tr>
-            <tr data-r="IL" data-e="10,83 ₪"><th scope="row">Израиль</th><td><bdi dir="ltr">10,90 ₪</bdi></td><td><bdi dir="ltr">129,90 ₪</bdi></td></tr>
+            <tr data-r="IL" data-e="10,83 ₪" data-peu><th scope="row">Израиль</th><td><bdi dir="ltr">10,90 ₪</bdi></td><td><bdi dir="ltr">129,90 ₪</bdi></td></tr>
             <tr data-r="IN" data-e="100 ₹"><th scope="row">Индия</th><td><bdi dir="ltr">120 ₹</bdi></td><td><bdi dir="ltr">1 200 ₹</bdi></td></tr>
             <tr data-r="JO" data-e="0,96 JOD"><th scope="row">Иордания</th><td><bdi dir="ltr">1,150 JOD</bdi></td><td><bdi dir="ltr">11,550 JOD</bdi></td></tr>
             <tr data-r="IQ" data-e="2 050 IQD"><th scope="row">Ирак</th><td><bdi dir="ltr">2 450 IQD</bdi></td><td><bdi dir="ltr">24 600 IQD</bdi></td></tr>
@@ -269,7 +269,7 @@
       var t = r.filter(function (x) { return x.dataset.r === s.value; })[0], b = t.cells[2].querySelector('bdi').cloneNode(); b.textContent = t.dataset.e;
       q('[data-m]').innerHTML = t.cells[1].innerHTML; q('[data-a]').innerHTML = t.cells[2].innerHTML; q('.formule [data-e]').replaceChildren(b);
       document.querySelectorAll('.montant').forEach(function (m) { m.classList.toggle('long', m.textContent.length > 8); });
-      var n = q('.pays-sans'); n.hidden = !('sans' in t.dataset); n.querySelector('bdi').textContent = nom(t);
+      var n = q('.pays-sans'); q('.cadeau').hidden = 'peu' in t.dataset; n.hidden = !('sans' in t.dataset); n.querySelector('bdi').textContent = nom(t);
     }
     var g = (/-([A-Z]{2})$/.exec(navigator.language || '') || [])[1]; s.value = q('tr[data-r="' + g + '"]') ? g : s.dataset.pays;
     s.addEventListener('change', montre); montre();
