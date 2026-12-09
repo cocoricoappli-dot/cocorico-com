@@ -61,5 +61,6 @@ const pref=(navigator.languages||[navigator.language]).map(x=>x.slice(0,2).toLow
 const m=pref.map(c=>L.find(a=>a.lang===c)).find(Boolean)||L.find(a=>a.lang==='en');m.classList.add('mien');dit(m);
 for(const a of L){a.addEventListener('mouseenter',()=>dit(a));a.addEventListener('focus',()=>dit(a));a.addEventListener('mouseleave',()=>dit(m))}
 </script>
+  <script src="sons.js?v=2612109"></script>
 </body>
 </html>
