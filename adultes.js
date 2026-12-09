@@ -50,9 +50,9 @@
       bat(); m.classList.add('chute'); await dans(calme ? 0 : 1050); montre(perdus);
     }
     await dans(1100);
-    if (perdus === 6) { phrase.textContent = "Ton cœur a perdu tous ses morceaux aujourd'hui.\nPrends soin de toi."; await dans(3200); }
+    if (perdus === 6) { phrase.textContent = document.body.dataset.vide || "Ton cœur a perdu tous ses morceaux aujourd'hui.\nPrends soin de toi."; await dans(3200); }
     page('message');
-    for (var s = 8; s > 0; s--) { q.querySelector('.compte').textContent = 'Fermeture dans ' + s + ' s'; await dans(1000); }
+    for (var s = 8; s > 0; s--) { q.querySelector('.compte').textContent = (document.body.dataset.fermeture || 'Fermeture dans {s} s').replace('{s}', s); await dans(1000); }
     question();
   });
   montre(0); question();
