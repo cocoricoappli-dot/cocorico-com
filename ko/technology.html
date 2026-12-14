@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://applicocorico.com/ko/technology.html">
+<link rel="alternate" hreflang="fr" href="https://applicocorico.fr/notre-technologie.html">
+<link rel="alternate" hreflang="en" href="https://applicocorico.com/en/technology.html">
+<link rel="alternate" hreflang="es" href="https://applicocorico.com/es/technology.html">
+<link rel="alternate" hreflang="pt" href="https://applicocorico.com/pt/technology.html">
+<link rel="alternate" hreflang="de" href="https://applicocorico.com/de/technology.html">
+<link rel="alternate" hreflang="it" href="https://applicocorico.com/it/technology.html">
+<link rel="alternate" hreflang="nl" href="https://applicocorico.com/nl/technology.html">
+<link rel="alternate" hreflang="pl" href="https://applicocorico.com/pl/technology.html">
+<link rel="alternate" hreflang="sv" href="https://applicocorico.com/sv/technology.html">
+<link rel="alternate" hreflang="da" href="https://applicocorico.com/da/technology.html">
+<link rel="alternate" hreflang="nb" href="https://applicocorico.com/nb/technology.html">
+<link rel="alternate" hreflang="ro" href="https://applicocorico.com/ro/technology.html">
+<link rel="alternate" hreflang="ru" href="https://applicocorico.com/ru/technology.html">
+<link rel="alternate" hreflang="ar" href="https://applicocorico.com/ar/technology.html">
+<link rel="alternate" hreflang="he" href="https://applicocorico.com/he/technology.html">
+<link rel="alternate" hreflang="ja" href="https://applicocorico.com/ja/technology.html">
+<link rel="alternate" hreflang="ko" href="https://applicocorico.com/ko/technology.html">
+<title>Cocorico – 우리의 기술</title>
+<meta name="description" content="Cocorico가 상처 주는 메시지를 가리는 방법: 화면 위에 한 겹을 덮고, 비교는 휴대전화 안에서 합니다. 인공지능 없이, 아무것도 저장하거나 보내지 않습니다.">
+<link rel="icon" type="image/png" href="../icone.png?v=2612035">
+<link rel="stylesheet" href="../style.css?v=2612200">
+<style>
+  :root { --nuit: #04124f; --or: #F3D08A; --bleu: #0A5DC0; --encre: #0a0f3a; --doux: #CFE0FA; }
+  html { overflow-x: hidden; }
+  body { background: var(--nuit); color: #fff; }
+  .t-haut { background: radial-gradient(120% 90% at 50% 30%, #0b63c9 0%, #072a85 55%, var(--nuit) 100%); }
+  .haut { background: none; }
+
+  /* l'ouverture : le téléphone vu en tranches */
+  .t-ouvre { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; max-width: 1080px; margin: 0 auto; padding: 130px 20px 40px; }
+  .t-ouvre h1 { width: auto; margin: 0; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; text-align: start; text-wrap: balance; }
+  .t-ouvre h1::after { display: none; }
+  .t-ouvre p { margin: 18px 0 0; max-width: 40ch; font-size: 1.15rem; line-height: 1.55; color: var(--doux); }
+  .t-ouvre p b { color: var(--or); }
+  .tranches { position: relative; height: 520px; perspective: 1400px; }
+  .pile { position: absolute; left: 50%; top: 52%; width: 232px; height: 420px; margin: -210px 0 0 -116px; transform-style: preserve-3d; transform: rotateX(52deg) rotateZ(-34deg); }
+  .couche { position: absolute; inset: 0; border-radius: 30px; overflow: hidden; }
+  .appli { background: #EEF2F8; border: 8px solid #0b1020; color: #17223a; box-shadow: -30px 40px 60px rgba(0,0,25,.5); }
+  .calque { border: 3px dashed rgba(243,208,138,.85); background: rgba(243,208,138,.07); transform: translateZ(var(--haut, 0px)); }
+  .t-titre { display: block; padding: 14px 14px 9px; background: #6D3FB5; color: #fff; font: 800 14px/1.2 "Segoe UI", Arial, sans-serif; }
+  .fil { position: absolute; left: 0; right: 0; top: 44px; bottom: 0; overflow: hidden; }
+  .bulles { display: flex; flex-direction: column; gap: 10px; padding: 12px 12px 0; will-change: transform; }
+  .b { flex: 0 0 46px; display: flex; align-items: center; padding: 0 12px; border-radius: 4px 15px 15px 15px; background: #fff; font: 600 13px/1.25 "Segoe UI", Arial, sans-serif; }
+  .b.moi { align-self: flex-end; border-radius: 15px 4px 15px 15px; background: #6D3FB5; color: #fff; }
+  .b.blesse { color: #9B1008; font-weight: 800; background: #FFE4E1; box-shadow: inset 0 0 0 2px #EF4135; }
+  .calque .b { background: none; color: transparent; box-shadow: none; }
+  .calque .b.blesse { justify-content: center; gap: 8px; border-radius: 14px; background: var(--bleu); color: #fff; font-weight: 900; box-shadow: inset 0 0 0 2px var(--or), 0 0 20px rgba(243,208,138,.7); }
+  .calque .b img { width: 30px; height: 30px; }
+  .calque .fil { top: 49px; left: 5px; right: 5px; bottom: 5px; }
+  .etiquette { position: absolute; z-index: 2; margin: 0; padding: 7px 14px; border-radius: 30px; font-size: .85rem; font-weight: 800; }
+  .etiquette.haut-e { right: 0; top: 40px; background: var(--or); color: var(--encre); }
+  .etiquette.bas-e { left: 0; bottom: 26px; background: #fff; color: var(--encre); }
+
+  .t-bloc { max-width: 960px; margin: 0 auto; padding: 56px 20px; }
+  .t-bloc + .t-bloc { border-top: 1px solid rgba(255,255,255,.14); }
+  .t-bloc h2 { margin: 0 0 10px; color: #fff; font-size: clamp(1.5rem, 3.4vw, 2.1rem); line-height: 1.2; text-align: start; }
+  .t-bloc h2::after { display: none; }
+  .t-bloc > p { margin: 0 0 24px; text-align: start; max-width: 62ch; line-height: 1.6; color: var(--doux); }
+
+  .etapes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: e; }
+  .etapes li { position: relative; padding: 58px 0 0; padding-inline-end: 22px; counter-increment: e; color: var(--doux); line-height: 1.55; }
+  .etapes li::before { content: counter(e); position: absolute; inset-inline-start: 0; top: 0; z-index: 1; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--or); color: var(--encre); font-weight: 900; }
+  .etapes li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 48px; inset-inline-end: 8px; top: 19px; height: 3px; background: rgba(243,208,138,.45); }
+  .etapes b { display: block; margin-bottom: 4px; color: #fff; font-size: 1.1rem; }
+
+  .deguise { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .deguise button { min-width: 172px; min-height: 76px; padding: 10px 16px; border: 0; border-radius: 16px; background: #fff; color: var(--encre); font: inherit; cursor: pointer; }
+  .deguise button span { display: block; font-size: 1.25rem; font-weight: 900; }
+  .deguise button small { display: block; font-size: .8rem; color: #56607d; }
+  .deguise button[aria-pressed="true"] { background: var(--bleu); color: #fff; box-shadow: inset 0 0 0 2px var(--or); }
+  .deguise button[aria-pressed="true"] small { color: var(--doux); }
+  .deguise button:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+
+  .film { display: block; width: 100%; aspect-ratio: 1440 / 800; border: 0; background: var(--nuit); }
+
+  .deux { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; }
+  .deux > div { padding: 22px; border-radius: 20px; }
+  .reste { background: rgba(255,255,255,.1); }
+  .part { border: 2px dashed rgba(243,208,138,.6); }
+  .deux h3 { margin: 0 0 10px; font-size: 1.1rem; color: var(--or); }
+  .deux ul, .limites { margin: 0; padding-inline-start: 20px; line-height: 1.6; color: var(--doux); }
+  .deux li, .limites li { margin-bottom: 6px; }
+  .t-bloc .suite a { color: var(--or); font-weight: 800; }
+
+  @media (min-width: 761px) {
+    .t-ouvre { max-width: 1020px; padding-top: 24px; padding-bottom: 16px; }
+    .tranches { height: clamp(360px, 100vh - 120px, 520px); translate: calc(-1 * clamp(0px, (100vw - 1000px) * .375, 100px)) 0; }
+    .etiquette.bas-e { left: 60px; bottom: -14px; }
+    .etiquette.haut-e { right: calc(-1 * (clamp(0px, (100vw - 1100px) * .42, 70px) + clamp(0px, (100vw - 1000px) * .52, 140px))); top: 24px; }
+    .pile { scale: min(1, calc((100vh - 120px) / 500px)); }
+  }
+  @media (min-width: 761px) { html:not([lang="fr"]) .tranches { translate: -20px 0; } html:not([lang="fr"]) .etiquette.haut-e { right: -10px; } }
+  [dir="rtl"] .tranches { translate: none; } [dir="rtl"] .etiquette.haut-e { right: 0; }
+  @media (max-width: 760px) {
+    .t-ouvre { grid-template-columns: 1fr; padding-top: 110px; text-align: center; }
+    .t-ouvre h1 { text-align: center; }
+    .t-ouvre p { margin-left: auto; margin-right: auto; }
+    .tranches { height: 470px; }
+    .pile { scale: .8; translate: -18px 0; }
+    .etapes { grid-template-columns: 1fr; gap: 24px; }
+    .etapes li { padding: 0; padding-inline-start: 58px; }
+    .etapes li:not(:last-child)::after { inset-inline-start: 19px; inset-inline-end: auto; top: 46px; bottom: -18px; width: 3px; height: auto; }
+    .deux { grid-template-columns: 1fr; }
+    .deguise button { flex: 1 1 140px; min-width: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="t-haut">
+  <header class="haut">
+    <nav class="choix-langue" aria-label="언어를 선택하세요">
+      <details>
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c5 5.2 5 13.2 0 18.4M12 2.8c-5 5.2-5 13.2 0 18.4"/></svg><img src="../drapeaux/kr.svg?v=2612190" alt="" width="30" height="20">한국어<svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg></summary>
+        <div class="liste-langues">
+          <a href="https://applicocorico.fr/notre-technologie.html" lang="fr" hreflang="fr"><img src="../drapeaux/fr.svg?v=2612190" alt="" width="30" height="20"><bdi>Français</bdi></a>
+          <a href="../en/technology.html" lang="en" hreflang="en"><img src="../drapeaux/gb.svg?v=2612190" alt="" width="30" height="20"><bdi>English</bdi></a>
+          <a href="../es/technology.html" lang="es" hreflang="es"><img src="../drapeaux/es.svg?v=2612190" alt="" width="30" height="20"><bdi>Español</bdi></a>
+          <a href="../pt/technology.html" lang="pt" hreflang="pt"><img src="../drapeaux/pt.svg?v=2612190" alt="" width="30" height="20"><bdi>Português</bdi></a>
+          <a href="../de/technology.html" lang="de" hreflang="de"><img src="../drapeaux/de.svg?v=2612190" alt="" width="30" height="20"><bdi>Deutsch</bdi></a>
+          <a href="../it/technology.html" lang="it" hreflang="it"><img src="../drapeaux/it.svg?v=2612190" alt="" width="30" height="20"><bdi>Italiano</bdi></a>
+          <a href="../nl/technology.html" lang="nl" hreflang="nl"><img src="../drapeaux/nl.svg?v=2612190" alt="" width="30" height="20"><bdi>Nederlands</bdi></a>
+          <a href="../pl/technology.html" lang="pl" hreflang="pl"><img src="../drapeaux/pl.svg?v=2612190" alt="" width="30" height="20"><bdi>Polski</bdi></a>
+          <a href="../sv/technology.html" lang="sv" hreflang="sv"><img src="../drapeaux/se.svg?v=2612190" alt="" width="30" height="20"><bdi>Svenska</bdi></a>
+          <a href="../da/technology.html" lang="da" hreflang="da"><img src="../drapeaux/dk.svg?v=2612190" alt="" width="30" height="20"><bdi>Dansk</bdi></a>
+          <a href="../nb/technology.html" lang="nb" hreflang="nb"><img src="../drapeaux/no.svg?v=2612190" alt="" width="30" height="20"><bdi>Norsk</bdi></a>
+          <a href="../ro/technology.html" lang="ro" hreflang="ro"><img src="../drapeaux/ro.svg?v=2612190" alt="" width="30" height="20"><bdi>Română</bdi></a>
+          <a href="../ru/technology.html" lang="ru" hreflang="ru"><img src="../drapeaux/ru.svg?v=2612190" alt="" width="30" height="20"><bdi>Русский</bdi></a>
+          <a href="../ar/technology.html" lang="ar" hreflang="ar"><img src="../drapeaux/ligue-arabe.svg?v=2612190" alt="" width="30" height="20"><bdi>العربية</bdi></a>
+          <a href="../he/technology.html" lang="he" hreflang="he"><img src="../drapeaux/il.svg?v=2612190" alt="" width="30" height="20"><bdi>עברית</bdi></a>
+          <a href="../ja/technology.html" lang="ja" hreflang="ja"><img src="../drapeaux/jp.svg?v=2612190" alt="" width="30" height="20"><bdi>日本語</bdi></a>
+          <a href="../ko/technology.html" lang="ko" hreflang="ko" aria-current="page"><img src="../drapeaux/kr.svg?v=2612190" alt="" width="30" height="20"><bdi>한국어</bdi></a>
+        </div>
+      </details>
+    </nav>
+    <nav class="menu">
+      <a href="./">홈</a><a href="exemples.html">사례</a><a href="pour-vous.html"><span class="etire">어른인&nbsp;</span>당신은요?</a><a href="world.html">세계 속 Cocorico</a><a href="technology.html" aria-current="page">우리의 기술</a><a href="prices.html">요금</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">문의</a><a href="confidentialite.html">개인정보</a>
+    </nav>
+  </header>
+  <div class="t-ouvre">
+    <div>
+      <h1>우리의 기술</h1>
+      <p>Cocorico는 화면 위에 투명한 층을 덮고 상처 주는 메시지만 가립니다. <b>모든 일은 휴대전화 안에서 이루어집니다.</b></p>
+    </div>
+    <div class="tranches" role="img" aria-label="두 겹으로 본 휴대전화: 아래는 메신저, 위는 상처 주는 메시지 두 개를 가리는 Cocorico 층입니다.">
+      <div class="pile" id="pile">
+        <div class="couche appli"><span class="t-titre">우리 반</span><div class="fil"><div class="bulles" id="dessous"></div></div></div>
+        <div class="couche calque"><div class="fil"><div class="bulles" id="dessus"></div></div></div>
+      </div>
+      <p class="etiquette haut-e">Cocorico 층</p>
+      <p class="etiquette bas-e">메신저는 그대로</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="t-bloc">
+    <h2>메시지가 가려지는 과정</h2>
+    <p>Cocorico는 앱이 화면에 표시된 내용을 알 수 있게 해 주는 Android 접근성 서비스를 사용합니다.</p>
+    <ol class="etapes">
+      <li><b>화면을 읽습니다</b>선택한 앱에서만 읽습니다.</li>
+      <li><b>그 자리에서 비교합니다</b>글은 휴대전화 안에서 단어와 표현 목록과 비교됩니다. 인공지능은 쓰지 않습니다.</li>
+      <li><b>가립니다</b>상처 주는 메시지는 「메시지가 가려졌습니다」 아래로 숨습니다. 보호자 코드로 몇 초간 읽을 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section class="t-bloc">
+    <h2>변형한 욕설도 알아봅니다</h2>
+    <p>글자 하나 바꾼다고 통과하지 않습니다. 예시를 눌러 가려 보세요.</p>
+    <ul class="deguise" id="deguise">
+      <li><button type="button" aria-pressed="false"><span>바8…</span><small>글자 대신 숫자</small></button></li>
+      <li><button type="button" aria-pressed="false"><span>바 . 보…</span><small>점이나 띄어쓰기</small></button></li>
+      <li><button type="button" aria-pressed="false"><span>ㅅ ㅂ…</span><small>줄임말</small></button></li>
+      <li><button type="button" aria-pressed="false"><span>🐷</span><small>욕으로 쓰는 이모지</small></button></li>
+    </ul>
+  </section>
+
+  <section class="t-bloc">
+    <h2>스크롤해도 가림막이 따라옵니다</h2>
+    <p>스크롤하는 동안 Cocorico는 매 프레임마다 가림막을 옮기고, 화면 밖으로 나간 메시지의 위치를 기억합니다. 아주 빠르게 넘기면 Cocorico가 읽기 전까지 새로운 메시지가 아주 잠깐 보일 수 있습니다.</p>
+    <iframe class="film" id="film" title="애니메이션: 「메시지가 가려졌습니다」 가림막이 스크롤되는 메시지를 따라갑니다."></iframe>
+  </section>
+
+  <section class="t-bloc">
+    <h2>남는 것과 나가는 것</h2>
+    <p>당신의 데이터를 받는 서버는 없습니다.</p>
+    <div class="deux">
+      <div class="reste">
+        <h3>휴대전화에 남는 것</h3>
+        <ul>
+          <li>메시지 내용: 저장하지도 보내지도 않습니다.</li>
+          <li>설정과 직접 추가한 단어.</li>
+          <li>가려진 각 메시지의 종류, 앱, 시각을 7일 동안 보관하며 코드로 볼 수 있습니다.</li>
+        </ul>
+      </div>
+      <div class="part">
+        <h3>인터넷을 거치는 것</h3>
+        <ul>
+          <li>부모에게 보내는 짧은 알림(켠 경우에만). 내용이나 보낸 사람은 담지 않습니다.</li>
+          <li>하루 한 번 내려받는 최신 단어 목록. 서명되어 있어 우리가 보낸 것이 아니면 거부합니다.</li>
+          <li>Google Play 구독 확인.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="suite" style="margin:18px 0 0"><a href="confidentialite.html">개인정보 처리방침 읽기</a></p>
+  </section>
+
+  <section class="t-bloc">
+    <h2>Cocorico가 못 하는 것</h2>
+    <p>미리 알아 두세요.</p>
+    <ul class="limites">
+      <li>Android 8 이상에서 작동합니다. iPhone, iPad, 컴퓨터는 지원하지 않습니다.</li>
+      <li>Roblox, Fortnite, Minecraft 같은 게임 안의 채팅은 읽을 수 없습니다.</li>
+      <li>Android 안전 모드에서는 보호가 꺼집니다. 매일 오던 「Cocorico 작동 중」 알림이 끊겨 알 수 있습니다.</li>
+      <li>어떤 목록도 모든 것을 걸러내지는 못합니다. 단어를 추가할 수 있고, 저희 목록도 계속 늘어납니다.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+    Cocorico는 Le P'tit Galopin이 제공합니다 · <a href="exemples.html">사례</a> · <a href="pour-vous.html"><span class="etire">어른인&nbsp;</span>당신은요?</a> · <a href="prices.html">요금</a> · <a href="faq.html">자주 묻는 질문</a> · <a href="contact.html">문의</a> · <a href="confidentialite.html">개인정보</a>
+    <nav class="reseaux" aria-label="소셜 미디어의 Cocorico"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Instagram의 Cocorico" title="Instagram의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Facebook의 Cocorico" title="Facebook의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="YouTube의 Cocorico" title="YouTube의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="TikTok의 Cocorico" title="TikTok의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="LinkedIn의 Cocorico" title="LinkedIn의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
+  </footer>
+
+<script>
+const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = id => document.getElementById(id);
+// la même conversation sur les deux tranches ; le calque ne dessine que les messages blessants
+const FIL = [["Sarah", "반 사진 나왔어!"], ["x", "너 진짜 못…"], ["moi", "고마워, 지은아 😊"], ["Inès", "소풍 최고!"], ["x", "맨 앞줄 저 못… 😂"], ["moi", "내일 봐!"]];
+for (const [id, calque] of [["dessous", false], ["dessus", true]]) {
+  for (let k = 0; k < 3; k++) for (const [qui, texte] of FIL) {
+    const d = document.createElement("div");
+    d.className = "b" + (qui === "x" ? " blesse" : qui === "moi" ? " moi" : "");
+    if (qui === "x" && calque) d.innerHTML = '<img src="../medaillon.png" alt="">메시지가<br>가려졌습니다'; else d.textContent = texte;
+    $(id).append(d);
+  }
+}
+// les tranches s'écartent et se rejoignent, les deux fils défilent ensemble : le calque ne décroche jamais
+const haut = FIL.length * 56, pile = $("pile");
+function pose(t) {
+  const phase = (t % 9) / 9, ecart = 45 + 85 * Math.max(0, Math.cos(phase * Math.PI * 2));
+  pile.style.setProperty("--haut", ecart + "px");
+  const y = (t * 28 + Math.sin(t * 1.3) * 40) % haut;
+  $("dessous").style.transform = $("dessus").style.transform = `translateY(${y - haut}px)`;
+}
+if (calme) pose(0);
+else requestAnimationFrame(function boucle(ms) { pose(ms / 1000); requestAnimationFrame(boucle); });
+
+for (const b of $("deguise").querySelectorAll("button")) {
+  const [mot, explication] = b.children, avant = mot.textContent;
+  b.onclick = () => {
+    const masque = b.getAttribute("aria-pressed") !== "true";
+    b.setAttribute("aria-pressed", masque); mot.textContent = masque ? "메시지가 가려졌습니다" : avant;
+  };
+}
+// l'animation est chargée quand on arrive dessus, pour qu'on la voie depuis le début
+new IntersectionObserver((e, o) => { if (!e[0].isIntersecting) return; o.disconnect(); $("film").src = "film.html"; }, { threshold: .3 }).observe($("film"));
+</script>
+</body>
+</html>
