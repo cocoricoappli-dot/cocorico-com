@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocorico – 선물권</title>
+  <meta name="description" content="Cocorico 선물권을 만들어 메시지로 보내거나 인쇄하세요.">
+  <link rel="canonical" href="https://applicocorico.com/ko/gift.html">
+  <link rel="icon" type="image/png" href="../icone.png?v=2612035">
+  <link rel="stylesheet" href="../style.css?v=2612200">
+  <link rel="stylesheet" href="../offrir.css?v=2612242">
+</head>
+<body class="page-bon">
+  <header>
+    <div class="bon-scene">
+      <h1>나의 선물권</h1>
+      <p>입력하면 카드가 채워집니다. <a class="retour" href="prices.html#offrir">요금으로 돌아가기</a></p>
+      <div class="scene-cadeau" style="--l:700px">
+        <div class="carte-cadeau" dir="ltr">
+          <div class="cc-fond"><i class="cc-reflet"></i></div>
+          <div class="cc-ruban"><img src="../ruban-cadeau.webp?v=2612242" alt=""></div><img class="cc-sceau" src="../sceau-cadeau.webp?v=2612242" alt="">
+          <div class="cc-texte"><span class="cc-offre">너에게 주는 선물</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">혐오는 문밖에 두세요.</span><span class="cc-noms"></span></div>
+          <span class="cc-coq"><video src="../coq_accueil.webm?v=2612083" poster="../coq_cadeau.webp?v=2612242" data-anime="../coq_accueil_tr.webp?v=2612083" autoplay muted loop playsinline preload="auto" aria-label="웃고 있는 Cocorico 수탉"></video></span>
+          <button type="button" class="cc-son" aria-label="짧은 음악 재생" title="짧은 음악 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.5a3.5 3.5 0 1 1-2-3.16V6.5l-7 1.6v10.4a3.5 3.5 0 1 1-2-3.16z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <form class="formulaire" id="bon-champs">
+      <label>받는 사람<input name="pour" maxlength="30" autocomplete="off" placeholder="받는 분 이름"></label>
+      <label>보내는 사람<input name="de" maxlength="30" autocomplete="off" placeholder="내 이름"></label>
+      <label class="large">선물<input name="cadeau" maxlength="50" autocomplete="off" value="1년 보호"></label>
+      <label class="large">짧은 한마디 (보내거나 인쇄하는 선물권에 표시)<input name="mot" maxlength="60" autocomplete="off" placeholder="네 생각이 나"></label>
+    </form>
+    <div class="actions">
+      <button type="button" class="principal" id="envoyer">선물권 보내기</button>
+      <button type="button" id="telecharger">이미지 다운로드</button>
+      <button type="button" id="imprimer">인쇄</button>
+    </div>
+    <p class="etat" role="status"></p>
+    <p class="petit">이름은 내 기기에만 남습니다. 이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다.</p>
+  </main>
+
+  <footer>
+    Cocorico 제작사: Le P'tit Galopin (프랑스) · <a href="./">홈</a> · <a href="./#questions">자주 묻는 질문</a> · <a href="./#contact">문의</a> · <a href="./#confidentialite">개인정보</a>
+    <nav class="reseaux" aria-label="소셜 미디어의 Cocorico"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Instagram의 Cocorico" title="Instagram의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Facebook의 Cocorico" title="Facebook의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="YouTube의 Cocorico" title="YouTube의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="TikTok의 Cocorico" title="TikTok의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="LinkedIn의 Cocorico" title="LinkedIn의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
+  </footer>
+  <img class="impression" alt="Cocorico 선물권">
+  <script>window.CADEAU_T = {"bientot":"Google Play 출시 예정.","de":"보내는 사람","devise":"혐오는 문밖에 두세요.","etat1":"선물권 이미지를 다운로드했습니다. 메시지에 첨부하세요.","etat2":"이미지를 다운로드 폴더에 저장했습니다.","jet":"너에게 주는 선물","ligne1":"Cocorico는 Android(8 이상) 휴대전화와 태블릿에서 상처 주는 메시지를 가립니다. 첫 달 무료.","ligne2":"이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다.","pour":"받는 사람","rtl":false};</script>
+  <script src="../coq-cadeau.js?v=2612243"></script>
+  <script src="../cadeau.js?v=2612243"></script>
+</body>
+</html>

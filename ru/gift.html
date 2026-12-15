@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocorico – Подарочный сертификат</title>
+  <meta name="description" content="Создайте подарочный сертификат Cocorico, отправьте его сообщением или распечатайте.">
+  <link rel="canonical" href="https://applicocorico.com/ru/gift.html">
+  <link rel="icon" type="image/png" href="../icone.png?v=2612035">
+  <link rel="stylesheet" href="../style.css?v=2612200">
+  <link rel="stylesheet" href="../offrir.css?v=2612242">
+</head>
+<body class="page-bon">
+  <header>
+    <div class="bon-scene">
+      <h1>Ваш подарочный сертификат</h1>
+      <p>Пишите, и открытка заполняется. <a class="retour" href="prices.html#offrir">Назад к ценам</a></p>
+      <div class="scene-cadeau" style="--l:700px">
+        <div class="carte-cadeau" dir="ltr">
+          <div class="cc-fond"><i class="cc-reflet"></i></div>
+          <div class="cc-ruban"><img src="../ruban-cadeau.webp?v=2612242" alt=""></div><img class="cc-sceau" src="../sceau-cadeau.webp?v=2612242" alt="">
+          <div class="cc-texte"><span class="cc-offre">Дарю тебе</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">Ненависть остаётся за дверью.</span><span class="cc-noms"></span></div>
+          <span class="cc-coq"><video src="../coq_accueil.webm?v=2612083" poster="../coq_cadeau.webp?v=2612242" data-anime="../coq_accueil_tr.webp?v=2612083" autoplay muted loop playsinline preload="auto" aria-label="Улыбающийся петух Cocorico"></video></span>
+          <button type="button" class="cc-son" aria-label="Сыграть мелодию" title="Сыграть мелодию"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.5a3.5 3.5 0 1 1-2-3.16V6.5l-7 1.6v10.4a3.5 3.5 0 1 1-2-3.16z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <form class="formulaire" id="bon-champs">
+      <label>Для<input name="pour" maxlength="30" autocomplete="off" placeholder="Имя получателя"></label>
+      <label>От<input name="de" maxlength="30" autocomplete="off" placeholder="Ваше имя"></label>
+      <label class="large">Подарок<input name="cadeau" maxlength="50" autocomplete="off" value="Год защиты"></label>
+      <label class="large">Несколько слов (на отправленном или распечатанном сертификате)<input name="mot" maxlength="60" autocomplete="off" placeholder="Думаю о тебе"></label>
+    </form>
+    <div class="actions">
+      <button type="button" class="principal" id="envoyer">Отправить сертификат</button>
+      <button type="button" id="telecharger">Скачать картинку</button>
+      <button type="button" id="imprimer">Распечатать</button>
+    </div>
+    <p class="etat" role="status"></p>
+    <p class="petit">Имена остаются на вашем устройстве. Сертификат не является кодом Google Play: о подписке договариваются даритель и получатель.</p>
+  </main>
+
+  <footer>
+    Издатель Cocorico — Le P'tit Galopin (Франция) · <a href="./">Главная</a> · <a href="./#questions">Частые вопросы</a> · <a href="./#contact">Контакты</a> · <a href="./#confidentialite">Приватность</a>
+    <nav class="reseaux" aria-label="Cocorico в социальных сетях"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Cocorico в Instagram" title="Cocorico в Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Cocorico в Facebook" title="Cocorico в Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="Cocorico в YouTube" title="Cocorico в YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="Cocorico в TikTok" title="Cocorico в TikTok"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="Cocorico в LinkedIn" title="Cocorico в LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
+  </footer>
+  <img class="impression" alt="Подарочный сертификат Cocorico">
+  <script>window.CADEAU_T = {"bientot":"Скоро в Google Play.","de":"От","devise":"Ненависть остаётся за дверью.","etat1":"Картинка сертификата скачана: прикрепите её к сообщению.","etat2":"Картинка сохранена в загрузках.","jet":"Дарю тебе","ligne1":"Cocorico скрывает обидные сообщения на телефонах и планшетах Android (8 и новее). Первый месяц бесплатно.","ligne2":"Этот сертификат не является кодом Google Play: о подписке договариваются даритель и получатель.","pour":"Для","rtl":false};</script>
+  <script src="../coq-cadeau.js?v=2612243"></script>
+  <script src="../cadeau.js?v=2612243"></script>
+</body>
+</html>
