@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://applicocorico.com/ko/gift.html">
   <link rel="icon" type="image/png" href="../icone.png?v=2612035">
   <link rel="stylesheet" href="../style.css?v=2612200">
-  <link rel="stylesheet" href="../offrir.css?v=2612242">
+  <link rel="stylesheet" href="../offrir.css?v=2612252">
 </head>
 <body class="page-bon">
   <header>
@@ -19,7 +19,7 @@
         <div class="carte-cadeau" dir="ltr">
           <div class="cc-fond"><i class="cc-reflet"></i></div>
           <div class="cc-ruban"><img src="../ruban-cadeau.webp?v=2612242" alt=""></div><img class="cc-sceau" src="../sceau-cadeau.webp?v=2612242" alt="">
-          <div class="cc-texte"><span class="cc-offre">너에게 주는 선물</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">혐오는 문밖에 두세요.</span><span class="cc-noms"></span></div>
+          <div class="cc-texte"><span class="cc-offre">너에게 주는 선물</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">혐오는 문밖에 두세요.</span><span class="cc-noms"></span><span class="cc-somme"></span></div>
           <span class="cc-coq"><video src="../coq_accueil.webm?v=2612083" poster="../coq_cadeau.webp?v=2612242" data-anime="../coq_accueil_tr.webp?v=2612083" autoplay muted loop playsinline preload="auto" aria-label="웃고 있는 Cocorico 수탉"></video></span>
           <button type="button" class="cc-son" aria-label="짧은 음악 재생" title="짧은 음악 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.5a3.5 3.5 0 1 1-2-3.16V6.5l-7 1.6v10.4a3.5 3.5 0 1 1-2-3.16z"/></svg></button>
         </div>
@@ -28,19 +28,28 @@
   </header>
 
   <main>
+    <section class="recu" id="recu" hidden>
+      <h2>Cocorico 1년이 선물로 도착했습니다.</h2>
+      <p class="recu-somme"></p>
+      <a class="bouton" href="./">Cocorico 알아보기</a>
+    </section>
     <form class="formulaire" id="bon-champs">
       <label>받는 사람<input name="pour" maxlength="30" autocomplete="off" placeholder="받는 분 이름"></label>
       <label>보내는 사람<input name="de" maxlength="30" autocomplete="off" placeholder="내 이름"></label>
-      <label class="large">선물<input name="cadeau" maxlength="50" autocomplete="off" value="1년 보호"></label>
+      <label class="large">받는 분의 국가<select name="pays"></select></label>
+      <label class="large">선물<input name="cadeau" maxlength="50" autocomplete="off" value="Cocorico 1년"></label>
       <label class="large">짧은 한마디 (보내거나 인쇄하는 선물권에 표시)<input name="mot" maxlength="60" autocomplete="off" placeholder="네 생각이 나"></label>
     </form>
+    <p class="somme" id="somme"></p>
     <div class="actions">
       <button type="button" class="principal" id="envoyer">선물권 보내기</button>
+      <button type="button" id="lien">선물 링크 복사</button>
       <button type="button" id="telecharger">이미지 다운로드</button>
       <button type="button" id="imprimer">인쇄</button>
     </div>
     <p class="etat" role="status"></p>
-    <p class="petit">이름은 내 기기에만 남습니다. 이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다. 팁: 받는 분 국가의 Google Play 기프트 카드를 함께 선물하세요. 잔액으로 구독료를 낼 수 있습니다.</p>
+    <p class="petit">이름은 내 기기에만 남습니다. 이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다. 1년을 선물로: 이 금액의 Google Play 기프트 카드를 함께 보내세요.</p>
+    <!--prix--><script type="application/json" id="prix-pays">{"GH":["가나알림 없음","GHS",150],"GA":["가봉알림 없음","EUR",14.99],"GM":["감비아","USD",10.99],"GN":["기니알림 없음","USD",10.99],"GW":["기니비사우","EUR",9.99],"NA":["나미비아","USD",15.99],"NG":["나이지리아","NGN",16000],"ZA":["남아프리카공화국","ZAR",319.9],"NE":["니제르알림 없음","EUR",9.99],"LR":["라이베리아","USD",10.99],"RW":["르완다알림 없음","USD",10.99],"LY":["리비아","USD",15.99],"ML":["말리","EUR",9.99],"MA":["모로코","MAD",199.99],"MU":["모리셔스알림 없음","USD",21.99],"MZ":["모잠비크","USD",10.99],"BW":["보츠와나","USD",15.99],"BF":["부르키나파소알림 없음","EUR",9.99],"SC":["세이셸","USD",21.99],"SO":["소말리아","USD",10.99],"SL":["시에라리온","USD",10.99],"DZ":["알제리","DZD",2250],"ER":["에리트리아","USD",10.99],"UG":["우간다알림 없음","USD",12.99],"EG":["이집트","EGP",659.9],"ZM":["잠비아알림 없음","USD",10.99],"DJ":["지부티","USD",10.99],"ZW":["짐바브웨알림 없음","USD",10.99],"TD":["차드알림 없음","USD",10.99],"CV":["카보베르데알림 없음","USD",15.99],"KE":["케냐","KES",1600],"KM":["코모로","USD",10.99],"CI":["코트디부아르알림 없음","XOF",7500],"CG":["콩고공화국알림 없음","USD",10.99],"CD":["콩고민주공화국","USD",10.99],"TZ":["탄자니아알림 없음","TZS",34000],"TG":["토고","EUR",9.99],"TN":["튀니지알림 없음","USD",15.99],"GT":["과테말라","USD",15.99],"GD":["그레나다","USD",21.99],"NI":["니카라과","USD",10.99],"DM":["도미니카 연방","USD",21.99],"DO":["도미니카공화국","USD",21.99],"MX":["멕시코","MXN",490],"BS":["바하마","USD",32.99],"BM":["버뮤다","USD",32.99],"VE":["베네수엘라","USD",10.99],"BZ":["벨리즈","USD",15.99],"BO":["볼리비아","BOB",194.99],"LC":["세인트루시아","USD",21.99],"KN":["세인트키츠 네비스","USD",32.99],"AR":["아르헨티나","ARS",35200],"HT":["아이티","USD",10.99],"AG":["앤티가 바부다","USD",32.99],"EC":["에콰도르","USD",15.99],"SV":["엘살바도르","USD",15.99],"VG":["영국령 버진아일랜드","USD",32.99],"HN":["온두라스","USD",10.99],"UY":["우루과이","USD",32.99],"JM":["자메이카알림 없음","USD",15.99],"CL":["칠레","CLP",26000],"CA":["캐나다","CAD",45.99],"KY":["케이맨 제도알림 없음","USD",32.99],"CR":["코스타리카","CRC",9500],"CO":["콜롬비아","COP",55000],"TC":["터크스 케이커스 제도","USD",32.99],"TT":["트리니다드 토바고","USD",21.99],"PA":["파나마","USD",21.99],"PY":["파라과이","PYG",100000],"PE":["페루","PEN",54.9],"KR":["대한민국","KRW",47000],"LB":["레바논","USD",15.99],"BH":["바레인알림 없음","USD",35.99],"SG":["싱가포르","SGD",44.9],"AE":["아랍에미리트","AED",124.99],"YE":["예멘","USD",10.99],"OM":["오만","USD",22.99],"JO":["요르단","JOD",11.55],"IQ":["이라크","IQD",24600],"IL":["이스라엘","ILS",129.9],"IN":["인도","INR",1200],"JP":["일본","JPY",5700],"KZ":["카자흐스탄","KZT",11990],"QA":["카타르알림 없음","QAR",120],"KW":["쿠웨이트","USD",32.99],"KG":["키르기스스탄","USD",10.99],"PK":["파키스탄","PKR",3000],"PH":["필리핀","PHP",1150],"HK":["홍콩","HKD",249],"DE":["독일","EUR",35.9],"LU":["룩셈부르크","EUR",34.99],"LI":["리히텐슈타인","CHF",30],"MC":["모나코","EUR",35.9],"MT":["몰타","EUR",34.99],"VA":["바티칸 시국","EUR",29.99],"BE":["벨기에","EUR",35.9],"SM":["산마리노","EUR",29.99],"CH":["스위스","CHF",28],"ES":["스페인","EUR",35.9],"IE":["아일랜드","EUR",36.99],"GB":["영국","GBP",29.99],"AT":["오스트리아","EUR",35.9],"IT":["이탈리아","EUR",36.99],"GI":["지브롤터","GBP",24.99],"PT":["포르투갈","EUR",36.99],"FR":["프랑스","EUR",35.9],"NZ":["뉴질랜드","NZD",69.99],"FM":["미크로네시아","USD",15.99],"VU":["바누아투","USD",15.99],"WS":["사모아","USD",15.99],"SB":["솔로몬 제도","USD",10.99],"AU":["오스트레일리아","AUD",53.99],"TO":["통가","USD",15.99],"PG":["파푸아뉴기니","USD",10.99],"FJ":["피지","USD",15.99]}</script><!--/prix-->
   </main>
 
   <footer>
@@ -48,7 +57,7 @@
     <nav class="reseaux" aria-label="소셜 미디어의 Cocorico"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Instagram의 Cocorico" title="Instagram의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Facebook의 Cocorico" title="Facebook의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="YouTube의 Cocorico" title="YouTube의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="TikTok의 Cocorico" title="TikTok의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="LinkedIn의 Cocorico" title="LinkedIn의 Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
   </footer>
   <img class="impression" alt="Cocorico 선물권">
-  <script>window.CADEAU_T = {"astuce":"팁: 받는 분 국가의 Google Play 기프트 카드를 함께 선물하세요. 잔액으로 구독료를 낼 수 있습니다.","bientot":"Google Play 출시 예정.","de":"보내는 사람","devise":"혐오는 문밖에 두세요.","etat1":"선물권 이미지를 다운로드했습니다. 메시지에 첨부하세요.","etat2":"이미지를 다운로드 폴더에 저장했습니다.","jet":"너에게 주는 선물","ligne1":"Cocorico는 Android(8 이상) 휴대전화와 태블릿에서 상처 주는 메시지를 가립니다. 첫 달 무료.","ligne2":"이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다.","pour":"받는 사람","rtl":false};</script>
+  <script>window.CADEAU_T = {"an":"1년","astuce":"1년을 선물로: 이 금액의 Google Play 기프트 카드를 함께 보내세요.","bientot":"Google Play 출시 예정.","copie":"링크를 복사했습니다. 메시지에 붙여 넣으세요.","copier":"이 링크를 복사하세요:","de":"보내는 사람","devise":"혐오는 문밖에 두세요.","etat1":"선물권 이미지를 다운로드했습니다. 메시지에 첨부하세요.","etat2":"이미지를 다운로드 폴더에 저장했습니다.","jet":"너에게 주는 선물","ligne1":"Cocorico는 Android(8 이상) 휴대전화와 태블릿에서 상처 주는 메시지를 가립니다. 첫 달 무료.","ligne2":"이 선물권은 Google Play 코드가 아닙니다. 구독은 주는 사람과 받는 사람이 정합니다.","pour":"받는 사람","recuSomme":"받으신 선물: {s}, 사는 나라에서의 Cocorico 1년 요금입니다.","recuTitre":"당신을 위한 선물","rtl":false,"somme":"이 나라에서의 Cocorico 1년: {s}. 이 금액의 Google Play 기프트 카드를 함께 보내세요."};</script>
   <script src="../coq-cadeau.js?v=2612244"></script>
   <script src="../cadeau.js?v=2612244"></script>
 </body>

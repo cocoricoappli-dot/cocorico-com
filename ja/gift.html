@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://applicocorico.com/ja/gift.html">
   <link rel="icon" type="image/png" href="../icone.png?v=2612035">
   <link rel="stylesheet" href="../style.css?v=2612200">
-  <link rel="stylesheet" href="../offrir.css?v=2612242">
+  <link rel="stylesheet" href="../offrir.css?v=2612252">
 </head>
 <body class="page-bon">
   <header>
@@ -19,7 +19,7 @@
         <div class="carte-cadeau" dir="ltr">
           <div class="cc-fond"><i class="cc-reflet"></i></div>
           <div class="cc-ruban"><img src="../ruban-cadeau.webp?v=2612242" alt=""></div><img class="cc-sceau" src="../sceau-cadeau.webp?v=2612242" alt="">
-          <div class="cc-texte"><span class="cc-offre">あなたに贈ります</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">憎しみは、外に置いていこう。</span><span class="cc-noms"></span></div>
+          <div class="cc-texte"><span class="cc-offre">あなたに贈ります</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">憎しみは、外に置いていこう。</span><span class="cc-noms"></span><span class="cc-somme"></span></div>
           <span class="cc-coq"><video src="../coq_accueil.webm?v=2612083" poster="../coq_cadeau.webp?v=2612242" data-anime="../coq_accueil_tr.webp?v=2612083" autoplay muted loop playsinline preload="auto" aria-label="笑顔のCocoricoのおんどり"></video></span>
           <button type="button" class="cc-son" aria-label="メロディーを鳴らす" title="メロディーを鳴らす"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.5a3.5 3.5 0 1 1-2-3.16V6.5l-7 1.6v10.4a3.5 3.5 0 1 1-2-3.16z"/></svg></button>
         </div>
@@ -28,19 +28,28 @@
   </header>
 
   <main>
+    <section class="recu" id="recu" hidden>
+      <h2>Cocorico 1年分が贈られました。</h2>
+      <p class="recu-somme"></p>
+      <a class="bouton" href="./">Cocoricoを見る</a>
+    </section>
     <form class="formulaire" id="bon-champs">
       <label>宛先<input name="pour" maxlength="30" autocomplete="off" placeholder="相手のお名前"></label>
       <label>贈り主<input name="de" maxlength="30" autocomplete="off" placeholder="あなたのお名前"></label>
-      <label class="large">贈り物<input name="cadeau" maxlength="50" autocomplete="off" value="1年間の安心"></label>
+      <label class="large">受け取る人の国<select name="pays"></select></label>
+      <label class="large">贈り物<input name="cadeau" maxlength="50" autocomplete="off" value="Cocorico 1年分"></label>
       <label class="large">ひとこと（送る券・印刷する券に入ります）<input name="mot" maxlength="60" autocomplete="off" placeholder="いつも想っています"></label>
     </form>
+    <p class="somme" id="somme"></p>
     <div class="actions">
       <button type="button" class="principal" id="envoyer">ギフト券を送る</button>
+      <button type="button" id="lien">ギフトリンクをコピー</button>
       <button type="button" id="telecharger">画像をダウンロード</button>
       <button type="button" id="imprimer">印刷</button>
     </div>
     <p class="etat" role="status"></p>
-    <p class="petit">お名前はお使いの端末の中だけに残ります。この券はGoogle Playのコードではありません。定期購入は贈る人と受け取る人の間で決めてください。 おすすめ：相手の国のGoogle Playギフトカードを添えると、その残高で定期購入を支払えます。</p>
+    <p class="petit">お名前はお使いの端末の中だけに残ります。この券はGoogle Playのコードではありません。定期購入は贈る人と受け取る人の間で決めてください。 1年分のプレゼント：この金額のGoogle Playギフトカードを添えてください。</p>
+    <!--prix--><script type="application/json" id="prix-pays">{"DZ":["アルジェリア","DZD",2250],"UG":["ウガンダ通知なし","USD",12.99],"EG":["エジプト","EGP",659.9],"ER":["エリトリア","USD",10.99],"GH":["ガーナ通知なし","GHS",150],"CV":["カーボベルデ通知なし","USD",15.99],"GA":["ガボン通知なし","EUR",14.99],"GM":["ガンビア","USD",10.99],"GN":["ギニア通知なし","USD",10.99],"GW":["ギニアビサウ","EUR",9.99],"KE":["ケニア","KES",1600],"CI":["コートジボワール通知なし","XOF",7500],"KM":["コモロ","USD",10.99],"CG":["コンゴ共和国通知なし","USD",10.99],"CD":["コンゴ民主共和国","USD",10.99],"ZM":["ザンビア通知なし","USD",10.99],"SL":["シエラレオネ","USD",10.99],"DJ":["ジブチ","USD",10.99],"ZW":["ジンバブエ通知なし","USD",10.99],"SC":["セーシェル","USD",21.99],"SO":["ソマリア","USD",10.99],"TZ":["タンザニア通知なし","TZS",34000],"TD":["チャド通知なし","USD",10.99],"TN":["チュニジア通知なし","USD",15.99],"TG":["トーゴ","EUR",9.99],"NG":["ナイジェリア","NGN",16000],"NA":["ナミビア","USD",15.99],"NE":["ニジェール通知なし","EUR",9.99],"BF":["ブルキナファソ通知なし","EUR",9.99],"BW":["ボツワナ","USD",15.99],"ML":["マリ","EUR",9.99],"MU":["モーリシャス通知なし","USD",21.99],"MZ":["モザンビーク","USD",10.99],"MA":["モロッコ","MAD",199.99],"LY":["リビア","USD",15.99],"LR":["リベリア","USD",10.99],"RW":["ルワンダ通知なし","USD",10.99],"ZA":["南アフリカ","ZAR",319.9],"AR":["アルゼンチン","ARS",35200],"AG":["アンティグア・バーブーダ","USD",32.99],"UY":["ウルグアイ","USD",32.99],"EC":["エクアドル","USD",15.99],"SV":["エルサルバドル","USD",15.99],"CA":["カナダ","CAD",45.99],"GT":["グアテマラ","USD",15.99],"GD":["グレナダ","USD",21.99],"KY":["ケイマン諸島通知なし","USD",32.99],"CR":["コスタリカ","CRC",9500],"CO":["コロンビア","COP",55000],"JM":["ジャマイカ通知なし","USD",15.99],"KN":["セントクリストファー・ネーヴィス","USD",32.99],"LC":["セントルシア","USD",21.99],"TC":["タークス・カイコス諸島","USD",32.99],"CL":["チリ","CLP",26000],"DO":["ドミニカ共和国","USD",21.99],"DM":["ドミニカ国","USD",21.99],"TT":["トリニダード・トバゴ","USD",21.99],"NI":["ニカラグア","USD",10.99],"HT":["ハイチ","USD",10.99],"PA":["パナマ","USD",21.99],"BS":["バハマ","USD",32.99],"BM":["バミューダ","USD",32.99],"PY":["パラグアイ","PYG",100000],"VE":["ベネズエラ","USD",10.99],"BZ":["ベリーズ","USD",15.99],"PE":["ペルー","PEN",54.9],"BO":["ボリビア","BOB",194.99],"HN":["ホンジュラス","USD",10.99],"MX":["メキシコ","MXN",490],"VG":["英領ヴァージン諸島","USD",32.99],"AE":["アラブ首長国連邦","AED",124.99],"YE":["イエメン","USD",10.99],"IL":["イスラエル","ILS",129.9],"IQ":["イラク","IQD",24600],"IN":["インド","INR",1200],"OM":["オマーン","USD",22.99],"KZ":["カザフスタン","KZT",11990],"QA":["カタール通知なし","QAR",120],"KG":["キルギス","USD",10.99],"KW":["クウェート","USD",32.99],"SG":["シンガポール","SGD",44.9],"BH":["バーレーン通知なし","USD",35.99],"PK":["パキスタン","PKR",3000],"PH":["フィリピン","PHP",1150],"JO":["ヨルダン","JOD",11.55],"LB":["レバノン","USD",15.99],"KR":["韓国","KRW",47000],"HK":["香港","HKD",249],"JP":["日本","JPY",5700],"IE":["アイルランド","EUR",36.99],"GB":["イギリス","GBP",29.99],"IT":["イタリア","EUR",36.99],"AT":["オーストリア","EUR",35.9],"SM":["サンマリノ","EUR",29.99],"GI":["ジブラルタル","GBP",24.99],"CH":["スイス","CHF",28],"ES":["スペイン","EUR",35.9],"DE":["ドイツ","EUR",35.9],"VA":["バチカン市国","EUR",29.99],"FR":["フランス","EUR",35.9],"BE":["ベルギー","EUR",35.9],"PT":["ポルトガル","EUR",36.99],"MT":["マルタ","EUR",34.99],"MC":["モナコ","EUR",35.9],"LI":["リヒテンシュタイン","CHF",30],"LU":["ルクセンブルク","EUR",34.99],"AU":["オーストラリア","AUD",53.99],"WS":["サモア","USD",15.99],"SB":["ソロモン諸島","USD",10.99],"TO":["トンガ","USD",15.99],"NZ":["ニュージーランド","NZD",69.99],"VU":["バヌアツ","USD",15.99],"PG":["パプアニューギニア","USD",10.99],"FJ":["フィジー","USD",15.99],"FM":["ミクロネシア連邦","USD",15.99]}</script><!--/prix-->
   </main>
 
   <footer>
@@ -48,7 +57,7 @@
     <nav class="reseaux" aria-label="SNS の Cocorico"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Instagram の Cocorico" title="Instagram の Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Facebook の Cocorico" title="Facebook の Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="YouTube の Cocorico" title="YouTube の Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="TikTok の Cocorico" title="TikTok の Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="LinkedIn の Cocorico" title="LinkedIn の Cocorico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
   </footer>
   <img class="impression" alt="Cocoricoのギフト券">
-  <script>window.CADEAU_T = {"astuce":"おすすめ：相手の国のGoogle Playギフトカードを添えると、その残高で定期購入を支払えます。","bientot":"Google Playで近日公開。","de":"贈り主","devise":"憎しみは、外に置いていこう。","etat1":"ギフト券の画像をダウンロードしました。メッセージに添付してください。","etat2":"画像をダウンロードフォルダーに保存しました。","jet":"あなたに贈ります","ligne1":"Cocoricoは、Android（8以降）のスマホとタブレットで傷つけるメッセージを隠します。最初の1か月は無料。","ligne2":"この券はGoogle Playのコードではありません。定期購入は贈る人と受け取る人の間で決めてください。","pour":"宛先","rtl":false};</script>
+  <script>window.CADEAU_T = {"an":"1年","astuce":"1年分のプレゼント：この金額のGoogle Playギフトカードを添えてください。","bientot":"Google Playで近日公開。","copie":"リンクをコピーしました。メッセージに貼り付けてください。","copier":"このリンクをコピーしてください：","de":"贈り主","devise":"憎しみは、外に置いていこう。","etat1":"ギフト券の画像をダウンロードしました。メッセージに添付してください。","etat2":"画像をダウンロードフォルダーに保存しました。","jet":"あなたに贈ります","ligne1":"Cocoricoは、Android（8以降）のスマホとタブレットで傷つけるメッセージを隠します。最初の1か月は無料。","ligne2":"この券はGoogle Playのコードではありません。定期購入は贈る人と受け取る人の間で決めてください。","pour":"宛先","recuSomme":"あなたへのギフト：{s}。お住まいの国でのCocorico 1年分の料金です。","recuTitre":"あなたへのギフト","rtl":false,"somme":"この国でのCocorico 1年分：{s}。この金額のGoogle Playギフトカードを添えてください。"};</script>
   <script src="../coq-cadeau.js?v=2612244"></script>
   <script src="../cadeau.js?v=2612244"></script>
 </body>

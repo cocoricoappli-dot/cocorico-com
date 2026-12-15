@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://applicocorico.com/ar/gift.html">
   <link rel="icon" type="image/png" href="../icone.png?v=2612035">
   <link rel="stylesheet" href="../style.css?v=2612200">
-  <link rel="stylesheet" href="../offrir.css?v=2612242">
+  <link rel="stylesheet" href="../offrir.css?v=2612252">
 </head>
 <body class="page-bon">
   <header>
@@ -19,7 +19,7 @@
         <div class="carte-cadeau" dir="ltr">
           <div class="cc-fond"><i class="cc-reflet"></i></div>
           <div class="cc-ruban"><img src="../ruban-cadeau.webp?v=2612242" alt=""></div><img class="cc-sceau" src="../sceau-cadeau.webp?v=2612242" alt="">
-          <div class="cc-texte" dir="rtl"><span class="cc-offre">هديتي لك</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">الكراهية تبقى في الخارج.</span><span class="cc-noms"></span></div>
+          <div class="cc-texte" dir="rtl"><span class="cc-offre">هديتي لك</span><strong class="cc-nom">Cocorico</strong><span class="cc-devise">الكراهية تبقى في الخارج.</span><span class="cc-noms"></span><span class="cc-somme"></span></div>
           <span class="cc-coq"><video src="../coq_accueil.webm?v=2612083" poster="../coq_cadeau.webp?v=2612242" data-anime="../coq_accueil_tr.webp?v=2612083" autoplay muted loop playsinline preload="auto" aria-label="ديك Cocorico المبتسم"></video></span>
           <button type="button" class="cc-son" aria-label="تشغيل النغمة" title="تشغيل النغمة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.5a3.5 3.5 0 1 1-2-3.16V6.5l-7 1.6v10.4a3.5 3.5 0 1 1-2-3.16z"/></svg></button>
         </div>
@@ -28,19 +28,28 @@
   </header>
 
   <main>
+    <section class="recu" id="recu" hidden>
+      <h2>تُهدى إليك سنة مع Cocorico.</h2>
+      <p class="recu-somme"></p>
+      <a class="bouton" href="./">اكتشف Cocorico</a>
+    </section>
     <form class="formulaire" id="bon-champs">
       <label>إلى<input name="pour" maxlength="30" autocomplete="off" placeholder="اسم الشخص"></label>
       <label>من<input name="de" maxlength="30" autocomplete="off" placeholder="اسمك"></label>
-      <label class="large">الهدية<input name="cadeau" maxlength="50" autocomplete="off" value="سنة من الحماية"></label>
+      <label class="large">بلد الشخص المُهدى إليه<select name="pays"></select></label>
+      <label class="large">الهدية<input name="cadeau" maxlength="50" autocomplete="off" value="سنة مع Cocorico"></label>
       <label class="large">كلمة قصيرة (على القسيمة المرسلة أو المطبوعة)<input name="mot" maxlength="60" autocomplete="off" placeholder="أفكر فيك"></label>
     </form>
+    <p class="somme" id="somme"></p>
     <div class="actions">
       <button type="button" class="principal" id="envoyer">إرسال القسيمة</button>
+      <button type="button" id="lien">نسخ رابط القسيمة</button>
       <button type="button" id="telecharger">تنزيل الصورة</button>
       <button type="button" id="imprimer">طباعة</button>
     </div>
     <p class="etat" role="status"></p>
-    <p class="petit">تبقى الأسماء على جهازك. القسيمة ليست رمز Google Play: يتم الاتفاق على الاشتراك بين المُهدي والمُهدى إليه. فكرة: أرفق بطاقة هدايا Google Play من بلد الشخص: يمكن دفع الاشتراك من رصيدها.</p>
+    <p class="petit">تبقى الأسماء على جهازك. القسيمة ليست رمز Google Play: يتم الاتفاق على الاشتراك بين المُهدي والمُهدى إليه. سنة هدية: أرفق بطاقة هدايا Google Play بهذا المبلغ.</p>
+    <!--prix--><script type="application/json" id="prix-pays">{"ER":["إريتريا","USD",10.99],"DZ":["الجزائر","DZD",2250],"CV":["الرأس الأخضرمن دون تنبيهات","USD",15.99],"SO":["الصومال","USD",10.99],"GA":["الغابونمن دون تنبيهات","EUR",14.99],"MA":["المغرب","MAD",199.99],"NE":["النيجرمن دون تنبيهات","EUR",9.99],"UG":["أوغندامن دون تنبيهات","USD",12.99],"BW":["بوتسوانا","USD",15.99],"BF":["بوركينا فاسومن دون تنبيهات","EUR",9.99],"TD":["تشادمن دون تنبيهات","USD",10.99],"TZ":["تنزانيامن دون تنبيهات","TZS",34000],"TG":["توغو","EUR",9.99],"TN":["تونسمن دون تنبيهات","USD",15.99],"KM":["جزر القمر","USD",10.99],"CG":["جمهورية الكونغومن دون تنبيهات","USD",10.99],"CD":["جمهورية الكونغو الديمقراطية","USD",10.99],"ZA":["جنوب أفريقيا","ZAR",319.9],"DJ":["جيبوتي","USD",10.99],"RW":["رواندامن دون تنبيهات","USD",10.99],"ZM":["زامبيامن دون تنبيهات","USD",10.99],"ZW":["زيمبابويمن دون تنبيهات","USD",10.99],"CI":["ساحل العاجمن دون تنبيهات","XOF",7500],"SL":["سيراليون","USD",10.99],"SC":["سيشل","USD",21.99],"GM":["غامبيا","USD",10.99],"GH":["غانامن دون تنبيهات","GHS",150],"GN":["غينيامن دون تنبيهات","USD",10.99],"GW":["غينيا بيساو","EUR",9.99],"KE":["كينيا","KES",1600],"LY":["ليبيا","USD",15.99],"LR":["ليبيريا","USD",10.99],"ML":["مالي","EUR",9.99],"EG":["مصر","EGP",659.9],"MU":["موريشيوسمن دون تنبيهات","USD",21.99],"MZ":["موزمبيق","USD",10.99],"NA":["ناميبيا","USD",15.99],"NG":["نيجيريا","NGN",16000],"AR":["الأرجنتين","ARS",35200],"EC":["الإكوادور","USD",15.99],"SV":["السلفادور","USD",15.99],"MX":["المكسيك","MXN",490],"AG":["أنتيغوا وبربودا","USD",32.99],"UY":["أورغواي","USD",32.99],"PY":["باراغواي","PYG",100000],"BM":["برمودا","USD",32.99],"BZ":["بليز","USD",15.99],"PA":["بنما","USD",21.99],"BO":["بوليفيا","BOB",194.99],"PE":["بيرو","PEN",54.9],"TT":["ترينيداد وتوباغو","USD",21.99],"CL":["تشيلي","CLP",26000],"JM":["جامايكامن دون تنبيهات","USD",15.99],"BS":["جزر البهاما","USD",32.99],"VG":["جزر العذراء البريطانية","USD",32.99],"TC":["جزر توركس وكايكوس","USD",32.99],"KY":["جزر كايمانمن دون تنبيهات","USD",32.99],"DO":["جمهورية الدومينيكان","USD",21.99],"DM":["دومينيكا","USD",21.99],"KN":["سانت كيتس ونيفيس","USD",32.99],"LC":["سانت لوسيا","USD",21.99],"GD":["غرينادا","USD",21.99],"GT":["غواتيمالا","USD",15.99],"VE":["فنزويلا","USD",10.99],"CA":["كندا","CAD",45.99],"CR":["كوستاريكا","CRC",9500],"CO":["كولومبيا","COP",55000],"NI":["نيكاراغوا","USD",10.99],"HT":["هايتي","USD",10.99],"HN":["هندوراس","USD",10.99],"IL":["إسرائيل","ILS",129.9],"JO":["الأردن","JOD",11.55],"AE":["الإمارات العربية المتحدة","AED",124.99],"BH":["البحرينمن دون تنبيهات","USD",35.99],"IQ":["العراق","IQD",24600],"PH":["الفلبين","PHP",1150],"KW":["الكويت","USD",32.99],"IN":["الهند","INR",1200],"JP":["اليابان","JPY",5700],"YE":["اليمن","USD",10.99],"PK":["باكستان","PKR",3000],"SG":["سنغافورة","SGD",44.9],"OM":["عُمان","USD",22.99],"QA":["قطرمن دون تنبيهات","QAR",120],"KG":["قيرغيزستان","USD",10.99],"KZ":["كازاخستان","KZT",11990],"KR":["كوريا الجنوبية","KRW",47000],"LB":["لبنان","USD",15.99],"HK":["هونغ كونغ","HKD",249],"ES":["إسبانيا","EUR",35.9],"PT":["البرتغال","EUR",36.99],"VA":["الفاتيكان","EUR",29.99],"DE":["ألمانيا","EUR",35.9],"GB":["المملكة المتحدة","GBP",29.99],"AT":["النمسا","EUR",35.9],"IE":["أيرلندا","EUR",36.99],"IT":["إيطاليا","EUR",36.99],"BE":["بلجيكا","EUR",35.9],"GI":["جبل طارق","GBP",24.99],"SM":["سان مارينو","EUR",29.99],"CH":["سويسرا","CHF",28],"FR":["فرنسا","EUR",35.9],"LU":["لوكسمبورغ","EUR",34.99],"LI":["ليختنشتاين","CHF",30],"MT":["مالطا","EUR",34.99],"MC":["موناكو","EUR",35.9],"AU":["أستراليا","AUD",53.99],"PG":["بابوا غينيا الجديدة","USD",10.99],"TO":["تونغا","USD",15.99],"SB":["جزر سليمان","USD",10.99],"WS":["ساموا","USD",15.99],"VU":["فانواتو","USD",15.99],"FJ":["فيجي","USD",15.99],"FM":["ميكرونيزيا","USD",15.99],"NZ":["نيوزيلندا","NZD",69.99]}</script><!--/prix-->
   </main>
 
   <footer>
@@ -48,7 +57,7 @@
     <nav class="reseaux" aria-label="Cocorico على شبكات التواصل الاجتماعي"><a href="https://www.instagram.com/appli.cocorico/" target="_blank" rel="noopener" aria-label="Cocorico على Instagram" title="Cocorico على Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597353933640" target="_blank" rel="noopener" aria-label="Cocorico على Facebook" title="Cocorico على Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.5h3l.5-3.3h-3.5V7.3c0-1 .4-1.7 1.8-1.7H17V2.7c-.4 0-1.5-.2-2.7-.2-2.7 0-4.4 1.6-4.4 4.6v2.1H7v3.3h2.9V21z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Appli-Cocorico" target="_blank" rel="noopener" aria-label="Cocorico على YouTube" title="Cocorico على YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 8.2c.1-1.8 1.3-3 3.1-3.1C7.9 5 10 5 12 5s4.1 0 6.4.1c1.8.1 3 1.3 3.1 3.1.1 1.3.1 2.5.1 3.8s0 2.5-.1 3.8c-.1 1.8-1.3 3-3.1 3.1-2.3.1-4.4.1-6.4.1s-4.1 0-6.4-.1c-1.8-.1-3-1.3-3.1-3.1C2.4 14.5 2.4 13.3 2.4 12s0-2.5.1-3.8zM10 8.8v6.4l5.4-3.2z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@applicocorico" target="_blank" rel="noopener" aria-label="Cocorico على TikTok" title="Cocorico على TikTok"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12.5 3v11.6a3.6 3.6 0 1 1-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12.5 3.2c.4 2.9 2.4 4.7 5.3 4.9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a><a href="https://www.linkedin.com/company/appli-cocorico/" target="_blank" rel="noopener" aria-label="Cocorico على LinkedIn" title="Cocorico على LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.5" r="1.9" fill="currentColor"/><rect x="3.8" y="9" width="3.4" height="11.5" fill="currentColor"/><path d="M10.3 9h3.2v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.9 1.9 3.9 4.7v7.1h-3.4v-6.3c0-1.5-.3-2.6-1.8-2.6s-2.1 1.1-2.1 2.6v6.3h-3.4z" fill="currentColor"/></svg></a></nav>
   </footer>
   <img class="impression" alt="قسيمة هدية Cocorico">
-  <script>window.CADEAU_T = {"astuce":"فكرة: أرفق بطاقة هدايا Google Play من بلد الشخص: يمكن دفع الاشتراك من رصيدها.","bientot":"قريبًا على Google Play.","de":"من","devise":"الكراهية تبقى في الخارج.","etat1":"تم تنزيل صورة القسيمة: أرفقها برسالتك.","etat2":"حُفظت الصورة في التنزيلات.","jet":"هديتي لك","ligne1":"يُخفي Cocorico الرسائل الجارحة على هواتف وأجهزة أندرويد اللوحية (8 أو أحدث). الشهر الأول مجاني.","ligne2":"هذه القسيمة ليست رمز Google Play: يتم الاتفاق على الاشتراك بين المُهدي والمُهدى إليه.","pour":"إلى","rtl":true};</script>
+  <script>window.CADEAU_T = {"an":"سنة واحدة","astuce":"سنة هدية: أرفق بطاقة هدايا Google Play بهذا المبلغ.","bientot":"قريبًا على Google Play.","copie":"تم نسخ الرابط: الصقه في رسالتك.","copier":"انسخ هذا الرابط:","de":"من","devise":"الكراهية تبقى في الخارج.","etat1":"تم تنزيل صورة القسيمة: أرفقها برسالتك.","etat2":"حُفظت الصورة في التنزيلات.","jet":"هديتي لك","ligne1":"يُخفي Cocorico الرسائل الجارحة على هواتف وأجهزة أندرويد اللوحية (8 أو أحدث). الشهر الأول مجاني.","ligne2":"هذه القسيمة ليست رمز Google Play: يتم الاتفاق على الاشتراك بين المُهدي والمُهدى إليه.","pour":"إلى","recuSomme":"هديتك: {s}، سعر سنة مع Cocorico في بلدك.","recuTitre":"هدية لك","rtl":true,"somme":"سنة مع Cocorico في هذا البلد: {s}. أرفق بطاقة هدايا Google Play بهذا المبلغ."};</script>
   <script src="../coq-cadeau.js?v=2612244"></script>
   <script src="../cadeau.js?v=2612244"></script>
 </body>
